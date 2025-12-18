@@ -1,0 +1,298 @@
+<testsuite name="SingleScenario.Oman Sanity features" tests="1" errors="1" failures="0" skipped="0" time="201.588" timestamp="2025-12-17T17:29:03.848218" hostname="HARSHAD-APRAJ"><testcase classname="SingleScenario.Oman Sanity features" name="Check for Oman Import Quick AWB flow" status="hook_error" time="201.588"><error type="InvalidSessionIdException" message="HOOK-ERROR in after_scenario: InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x601223&#10;&#09;0x601264&#10;&#09;0x3ee52b&#10;&#09;0x42c635&#10;&#09;0x45b3a6&#10;&#09;0x456ed1&#10;&#09;0x456846&#10;&#09;0x3bebfd&#10;&#09;0x3bf18e&#10;&#09;0x3bf65d&#10;&#09;0x855264&#10;&#09;0x85081b&#10;&#09;0x86d0fa&#10;&#09;0x61b128&#10;&#09;0x62312d&#10;&#09;0x3be7ab&#10;&#09;0x3bddf7&#10;&#09;0x9a16ff&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[Traceback:
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 770, in run_hook
+    self.hooks[hook_name](ctx, *args)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "features\environment.py", line 89, in after_scenario
+    context.driver.save_screenshot(screenshot_path)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 1025, in save_screenshot
+    return self.get_screenshot_as_file(filename)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 1000, in get_screenshot_as_file
+    png = self.get_screenshot_as_png()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 1034, in get_screenshot_as_png
+    return b64decode(self.get_screenshot_as_base64().encode("ascii"))
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 1044, in get_screenshot_as_base64
+    return self.execute(Command.SCREENSHOT)["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check for Oman Import Quick AWB flow
+    Given I launch the OMAN browser ... passed in 3.297s
+    When I open the OMAN login page ... passed in 10.397s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.092s
+    And I click the OMAN SignIn button ... passed in 4.276s
+    And I should see the OMAN HOME page ... failed in 181.526s
+    And I hover over the OMAN sidebar to expand it ... skipped in 0.000s
+    And I search for Job Maintenance in the sidebar ... skipped in 0.000s
+    And I click on Import Job Maintenance ... skipped in 0.000s
+    And I should see the Import Job List label ... skipped in 0.000s
+    Then I click the "+" button to add a new job ... skipped in 0.000s
+    Then I should see the Create Quick AWB page ... skipped in 0.000s
+    And I enter "157" in the Prefix field ... skipped in 0.000s
+    And I enter AWB No in the MAWB No. field ... skipped in 0.000s
+    And I enter "10" in the NoP field ... skipped in 0.000s
+    And I enter "100" in the Gr Wt field ... skipped in 0.000s
+    And I enter "1122" in the fltNo field ... skipped in 0.000s
+    And I enter Flt date in the Flt date field ... skipped in 0.000s
+    And I enter "PERISHABLE" in the Nature of Goods field ... skipped in 0.000s
+    And I enter "PERISHABLE" in the Commodity field ... skipped in 0.000s
+    And I select "PERISHABLE" from the SHC dropdown ... skipped in 0.000s
+    And I select "SHIVAJI" in the Origin dropdown ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+HOOK-ERROR in after_scenario: InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x601223
+	0x601264
+	0x3ee52b
+	0x42c635
+	0x45b3a6
+	0x456ed1
+	0x456846
+	0x3bebfd
+	0x3bf18e
+	0x3bf65d
+	0x855264
+	0x85081b
+	0x86d0fa
+	0x61b128
+	0x62312d
+	0x3be7ab
+	0x3bddf7
+	0x9a16ff
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+Dashboard NOT found: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=143.0.7499.41); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x601223
+	0x601264
+	0x3ee6dd
+	0x3dd99e
+	0x3fc4e6
+	0x4621d8
+	0x47d44c
+	0x45b2e6
+	0x42d321
+	0x42e1d4
+	0x855264
+	0x85081b
+	0x86d0fa
+	0x61b128
+	0x62312d
+	0x609528
+	0x6096e9
+	0x5f3a78
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 32: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Harshad.Apraj\AppData\Roaming\Python\Python313\Scripts\behave.exe\__main__.py", line 6, in <module>
+    sys.exit(main())
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 294, in main
+    return run_behave(config)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 116, in run_behave
+    failed = runner.run()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1139, in run
+    return self.run_with_paths()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1159, in run_with_paths
+    return self.run_model()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 941, in run_model
+    failed = feature.run(self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 424, in run
+    failed = run_item.run(runner)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1192, in run
+    if not step.run(runner):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 2021, in run
+    runner.run_hook("after_step", self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 770, in run_hook
+    self.hooks[hook_name](ctx, *args)
+  File "features\environment.py", line 75, in after_step
+    logger.info(f"Step: {step.name} → {step.status.name} ({step.duration}s)")
+Message: 'Step: I launch the OMAN browser → passed (3.297s)'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 33: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Harshad.Apraj\AppData\Roaming\Python\Python313\Scripts\behave.exe\__main__.py", line 6, in <module>
+    sys.exit(main())
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 294, in main
+    return run_behave(config)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 116, in run_behave
+    failed = runner.run()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1139, in run
+    return self.run_with_paths()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1159, in run_with_paths
+    return self.run_model()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 941, in run_model
+    failed = feature.run(self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 424, in run
+    failed = run_item.run(runner)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1192, in run
+    if not step.run(runner):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 2021, in run
+    runner.run_hook("after_step", self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 770, in run_hook
+    self.hooks[hook_name](ctx, *args)
+  File "features\environment.py", line 75, in after_step
+    logger.info(f"Step: {step.name} → {step.status.name} ({step.duration}s)")
+Message: 'Step: I open the OMAN login page → passed (10.397s)'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 65: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Harshad.Apraj\AppData\Roaming\Python\Python313\Scripts\behave.exe\__main__.py", line 6, in <module>
+    sys.exit(main())
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 294, in main
+    return run_behave(config)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 116, in run_behave
+    failed = runner.run()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1139, in run
+    return self.run_with_paths()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1159, in run_with_paths
+    return self.run_model()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 941, in run_model
+    failed = feature.run(self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 424, in run
+    failed = run_item.run(runner)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1192, in run
+    if not step.run(runner):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 2021, in run
+    runner.run_hook("after_step", self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 770, in run_hook
+    self.hooks[hook_name](ctx, *args)
+  File "features\environment.py", line 75, in after_step
+    logger.info(f"Step: {step.name} → {step.status.name} ({step.duration}s)")
+Message: 'Step: I enter valid OMAN Freight Forwarder username and password → passed (2.092s)'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 37: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Harshad.Apraj\AppData\Roaming\Python\Python313\Scripts\behave.exe\__main__.py", line 6, in <module>
+    sys.exit(main())
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 294, in main
+    return run_behave(config)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 116, in run_behave
+    failed = runner.run()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1139, in run
+    return self.run_with_paths()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1159, in run_with_paths
+    return self.run_model()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 941, in run_model
+    failed = feature.run(self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 424, in run
+    failed = run_item.run(runner)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1192, in run
+    if not step.run(runner):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 2021, in run
+    runner.run_hook("after_step", self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 770, in run_hook
+    self.hooks[hook_name](ctx, *args)
+  File "features\environment.py", line 75, in after_step
+    logger.info(f"Step: {step.name} → {step.status.name} ({step.duration}s)")
+Message: 'Step: I click the OMAN SignIn button → passed (4.276s)'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Python313\Lib\logging\__init__.py", line 1153, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 38: character maps to <undefined>
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Harshad.Apraj\AppData\Roaming\Python\Python313\Scripts\behave.exe\__main__.py", line 6, in <module>
+    sys.exit(main())
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 294, in main
+    return run_behave(config)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\__main__.py", line 116, in run_behave
+    failed = runner.run()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1139, in run
+    return self.run_with_paths()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 1159, in run_with_paths
+    return self.run_model()
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 941, in run_model
+    failed = feature.run(self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 424, in run
+    failed = run_item.run(runner)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1192, in run
+    if not step.run(runner):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 2021, in run
+    runner.run_hook("after_step", self)
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\runner.py", line 770, in run_hook
+    self.hooks[hook_name](ctx, *args)
+  File "features\environment.py", line 75, in after_step
+    logger.info(f"Step: {step.name} → {step.status.name} ({step.duration}s)")
+Message: 'Step: I should see the OMAN HOME page → failed (181.526s)'
+Arguments: ()
+
+]]>
+</system-err></testcase></testsuite>

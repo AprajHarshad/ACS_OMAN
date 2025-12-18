@@ -1,0 +1,9 @@
+Execution Started
+Scenario Started: Check OMAN application with Freight Forwarder credentials
+Scenario Started: Check for Export Job Maintenance within OMAN application
+Scenario Started: Check for Export FULL DATA CAPTURE within OMAN application
+Scenario Started: Check for Export Shipment details within OMAN application
+Scenario Started: Check for Export Cargo details within OMAN application
+Scenario Started: Check for Export Assign AWB within OMAN application
+Scenario Started: Check for Stock Management with Freight Forwarder
+Scenario Started: Check for Stock Management with Airline
