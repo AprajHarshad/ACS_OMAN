@@ -1,0 +1,4751 @@
+<testsuite name="OMAN_Application.Oman Application All features" tests="101" errors="32" failures="4" skipped="0" time="8468.986" timestamp="2025-12-24T19:54:29.379498" hostname="HARSHAD-APRAJ"><testcase classname="OMAN_Application.Oman Application All features" name="Check OMAN application with Freight Forwarder credentials" status="passed" time="44.369"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check OMAN application with Freight Forwarder credentials
+    Given I launch the OMAN browser ... passed in 4.087s
+    When I open the OMAN login page ... passed in 14.004s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.387s
+    And I click the OMAN SignIn button ... passed in 4.762s
+    And I should see the OMAN HOME page ... passed in 19.129s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Check features on Dashboard page" status="failed" time="114.651"><failure type="AssertionError" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Export Job List label ... failed in 61.208s
+Location: features/OMAN_Application.feature:19
+ASSERT FAILED: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check features on Dashboard page
+    Given I launch the OMAN browser ... passed in 5.760s
+    When I open the OMAN login page ... passed in 16.623s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 4.354s
+    And I click the OMAN SignIn button ... passed in 4.460s
+    And I should see the OMAN HOME page ... passed in 17.598s
+    And I click the OMAN 1Y button ... passed in 4.286s
+    And Click on Dashboard page feature ... passed in 0.362s
+    And I should see the Export Job List label ... failed in 61.208s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Assign parameters to FDC" status="passed" time="250.941"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Assign parameters to FDC
+    Given I launch the OMAN browser ... passed in 4.448s
+    When I open the OMAN login page ... passed in 17.418s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.971s
+    And I click the OMAN SignIn button ... passed in 4.487s
+    And I should see the OMAN HOME page ... passed in 21.124s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.545s
+    And I search for Job Maintenance in the sidebar ... passed in 0.627s
+    And I click on Export Job Maintenance ... passed in 2.227s
+    And I should see the Export Job List label ... passed in 43.521s
+    And Click on Export New Job button ... passed in 5.290s
+    And Click on Export JOB DETAILS - FULL DATA CAPTURE ... passed in 0.493s
+    And Check for the Create Export Job page header ... passed in 1.712s
+    And Select required Export Shipper ... passed in 23.225s
+    And Select required Export Consignee ... passed in 18.800s
+    And Enter Export Reference Number ... passed in 12.171s
+    And Select Export Shipment Date ... passed in 10.584s
+    And Select Export Shipment Time ... passed in 14.055s
+    And Select Export Destination Airports ... passed in 17.994s
+    And Enter Export Total pieces ... passed in 3.930s
+    And Enter Export Gross Weight ... passed in 3.803s
+    And Enter Export Total Volume ... passed in 3.844s
+    And Enter Export Nature of Goods ... passed in 5.127s
+    And Enter Export Commodity ... passed in 12.752s
+    And Enter Export SHC ... passed in 8.067s
+    And Click on Export SAVE JOB ... passed in 6.573s
+    And I should see the Export Job List label ... passed in 4.153s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+✅ Clicked: Export JOB DETAILS - FULL DATA CAPTURE
+✅ Verified: Create Export Job page header displayed
+✅ Selected Export Shipper: EXPORT SHIPPER FROM MUSCAT
+✅ Selected Export Consignee: AIR CONSIGNEE
+✅ Export Reference Number entered: AUTOMATION118
+✅ Export Shipment Date set as Today
+✅ Export Shipment Time set: 23:23
+✅ Export Total pieces: 100
+✅ Export Gross Weight: 1000
+✅ Export Total Volume: 1000
+✅ Export Nature of Goods: GENERAL
+✅ Export Commodity: GEN
+✅ Export SHC: Printed Books
+✅ Clicked on Export SAVE JOB
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Send Ad-hoc rate request" status="error" time="175.703"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: And Click on Rates tab ... undefined in 0.000s
+Location: features/OMAN_Application.feature:65
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Send Ad-hoc rate request
+    Given I launch the OMAN browser ... passed in 5.779s
+    When I open the OMAN login page ... passed in 15.793s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.271s
+    And I click the OMAN SignIn button ... passed in 5.313s
+    And I should see the OMAN HOME page ... passed in 17.119s
+    And I hover over the OMAN sidebar to expand it ... passed in 1.024s
+    And I search for Job Maintenance in the sidebar ... passed in 0.671s
+    And I click on Export Job Maintenance ... passed in 2.202s
+    And I should see the Export Job List label ... passed in 33.095s
+    And Click on Edit button on Export Job List ... passed in 92.436s
+    And Click on Rates tab ... undefined in 0.000s
+    And I click on Export Ad hoc Rate link ... undefined in 0.000s
+    And I enter Freight Rate within Freight charges ... undefined in 0.000s
+    And I select Product Code within Freight charges ... undefined in 0.000s
+    And I enter Remarks within Freight charges ... undefined in 0.000s
+    And I click on SEND within Freight charges ... undefined in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+🟩 Clicked EDIT on Job List. Waiting 1 minute to check again...
+🟩 ASSIGN AWB button is visible, stopping EDIT loop.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Respond to Ad-hoc rate reqeust (Accept, Reject, Change scenarios)" status="error" time="44.021"><error type="AttributeError" message="'ExportPage' object has no attribute 'safe_get_text'">
+<![CDATA[
+Failing step: And Check for the Ad hoc Rate Requests page header ... error in 0.012s
+Location: features/OMAN_Application.feature:79
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 606, in step_impl
+    context.page.verify_export_adhoc_rate_header()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 1531, in verify_export_adhoc_rate_header
+    assert self.safe_get_text(ExportLocators.EXPORT_ADHOC_RATE_HEADER)
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ExportPage' object has no attribute 'safe_get_text'
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Respond to Ad-hoc rate reqeust (Accept, Reject, Change scenarios)
+    Given I launch the OMAN browser ... passed in 3.222s
+    When I open the OMAN login page ... passed in 16.590s
+    And I enter valid OMAN Airline username and password ... passed in 3.550s
+    And I click the OMAN SignIn button ... passed in 4.349s
+    And I should see the OMAN HOME page ... passed in 15.152s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.778s
+    And Search for Ad hoc Rate ... passed in 0.368s
+    And Check for the Ad hoc Rate Requests page header ... error in 0.012s
+    And Click on eye icon of first entry in Ad hoc Rate table ... skipped in 0.000s
+    And Click on Export ACCEPT RATE ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Send Airline booking request to Airline (Manual and with flight schedule)" status="error" time="199.538"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: And Select Export Airline from dropdown ... undefined in 0.000s
+Location: features/OMAN_Application.feature:104
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Send Airline booking request to Airline (Manual and with flight schedule)
+    Given I launch the OMAN browser ... passed in 3.691s
+    When I open the OMAN login page ... passed in 15.626s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.509s
+    And I click the OMAN SignIn button ... passed in 4.373s
+    And I should see the OMAN HOME page ... passed in 14.753s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.313s
+    And I search for Job Maintenance in the sidebar ... passed in 0.636s
+    And I click on Export Job Maintenance ... passed in 2.200s
+    And I should see the Export Job List label ... passed in 33.079s
+    And Click on Edit button on Export Job List ... passed in 91.668s
+    And Click on Export Flights tab ... passed in 3.801s
+    And Click on Export MANUAL BOOKING button ... passed in 5.207s
+    And Enter Export Airline No ... passed in 0.962s
+    And Select Export Airline Time ... passed in 15.204s
+    And Click on Export MANUAL BOOKING button ... passed in 4.516s
+    And Select Export Airline from dropdown ... undefined in 0.000s
+    And Select Export Destination ... undefined in 0.000s
+    And Select Export Airline Date ... skipped in 0.000s
+    And Select Export Airline Time ... skipped in 0.000s
+    And Click on SEND BOOKING REQUEST ... skipped in 0.000s
+    And Click on YES button on Confirmation popup ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+🟩 Clicked EDIT on Job List. Waiting 1 minute to check again...
+🟩 ASSIGN AWB button is visible, stopping EDIT loop.
+[INFO] Clicked: ('xpath', "//button[@id='listview__tab-flight']")
+✔ Clicked Export Flights tab
+[WARN] Clicked using JS: ('xpath', "//button[@class='ml-2 mb-2 new-btn-outlined new-btn-md ng-star-inserted']")
+✔ Clicked Export Manual Booking
+[INFO] Typed '2992' into ('xpath', "//input[@id='txtFlightNo']")
+✔ Selected Export Airline
+[ERROR] Element NOT found: ('xpath', "//igx-input-group[@class='igx-input-group igx-input-group--prefixed igx-input-group--placeholder igx-input-group--filled igx-input-group--suffixed']//input[@placeholder='HH:mm']")
+[ERROR] safe_type failed: ('xpath', "//igx-input-group[@class='igx-input-group igx-input-group--prefixed igx-input-group--placeholder igx-input-group--filled igx-input-group--suffixed']//input[@placeholder='HH:mm']")
+✔ Selected Export Airline
+[WARN] Clicked using JS: ('xpath', "//button[@class='ml-2 mb-2 new-btn-outlined new-btn-md ng-star-inserted']")
+✔ Clicked Export Manual Booking
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Respond to booking request on platform" status="error" time="7.85"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: And I enter valid OMAN Airline username and password ... undefined in 0.000s
+Location: features/OMAN_Application.feature:113
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Respond to booking request on platform
+    Given I launch the OMAN browser ... passed in 7.850s
+    And I enter valid OMAN Airline username and password ... undefined in 0.000s
+    And I click the OMAN SignIn button ... undefined in 0.000s
+    And Search for Booking Request ... undefined in 0.000s
+    And Check for the Freight Booking Request page header ... undefined in 0.000s
+    And Click on eye icon of first entry in Freight Booking table ... undefined in 0.000s
+    And Click on Export CONFIRM BOOKING button ... undefined in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Change/Cancel Airline booking request" status="hook_error" time="3.439"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: And I enter valid OMAN Airline username and password ... undefined in 0.000s
+Location: features/OMAN_Application.feature:122
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Change/Cancel Airline booking request
+    Given I launch the OMAN browser ... passed in 3.439s
+    And I enter valid OMAN Airline username and password ... undefined in 0.000s
+    And I click the OMAN SignIn button ... undefined in 0.000s
+    And Search for Booking Request ... undefined in 0.000s
+    And Check for the Freight Booking Request page header ... undefined in 0.000s
+    And Click on eye icon of first entry in Freight Booking table ... undefined in 0.000s
+    And Click on Export REJECT button ... undefined in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+HOOK-ERROR in after_scenario: FileNotFoundError: [Errno 2] No such file or directory: 'screenshots/PCS/Change/Cancel Airline booking request.png'
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Receive Airline booking response and confirmation on booking-check the status updated" status="passed" time="176.687"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Receive Airline booking response and confirmation on booking-check the status updated
+    Given I launch the OMAN browser ... passed in 3.705s
+    When I open the OMAN login page ... passed in 13.715s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 1.903s
+    And I click the OMAN SignIn button ... passed in 4.790s
+    And I should see the OMAN HOME page ... passed in 16.591s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.383s
+    And I search for Job Maintenance in the sidebar ... passed in 0.695s
+    And I click on Export Job Maintenance ... passed in 2.223s
+    And I should see the Export Job List label ... passed in 37.524s
+    And Click on Edit button on Export Job List ... passed in 91.508s
+    And Click on Export Flights tab ... passed in 3.650s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+🟩 Clicked EDIT on Job List. Waiting 1 minute to check again...
+🟩 ASSIGN AWB button is visible, stopping EDIT loop.
+[INFO] Clicked: ('xpath', "//button[@id='listview__tab-flight']")
+✔ Clicked Export Flights tab
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Check FFR/FFA/FSUBKD message exchange and status update of booking" status="passed" time="227.116"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check FFR/FFA/FSUBKD message exchange and status update of booking
+    Given I launch the OMAN browser ... passed in 4.017s
+    When I open the OMAN login page ... passed in 28.552s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 5.435s
+    And I click the OMAN SignIn button ... passed in 4.474s
+    And I should see the OMAN HOME page ... passed in 23.977s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.287s
+    And I search for Job Maintenance in the sidebar ... passed in 0.666s
+    And I click on Export Job Maintenance ... passed in 2.232s
+    And I should see the Export Job List label ... passed in 61.169s
+    And Click on Edit button on Export Job List ... passed in 92.519s
+    And Click on Export Flights tab ... passed in 3.788s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+🟩 Clicked EDIT on Job List. Waiting 1 minute to check again...
+🟩 ASSIGN AWB button is visible, stopping EDIT loop.
+[INFO] Clicked: ('xpath', "//button[@id='listview__tab-flight']")
+✔ Clicked Export Flights tab
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Check generation of FSU BKD upon booking confirmation" status="passed" time="108.525"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check generation of FSU BKD upon booking confirmation
+    Given I launch the OMAN browser ... passed in 13.682s
+    When I open the OMAN login page ... passed in 4.432s
+    And I enter valid OMAN Admin username and password ... passed in 33.035s
+    And I click the OMAN SignIn button ... passed in 4.531s
+    And I should see the OMAN HOME page ... passed in 30.998s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.427s
+    And I search for Messaging Tracker In in the sidebar ... passed in 1.010s
+    And I click on Messaging Tracker ... passed in 20.213s
+    And I should see the Messaging Tracker label ... passed in 0.197s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Assign AWB to the job manually" status="failed" time="152.315"><failure type="AssertionError" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Export Job List label ... failed in 61.352s
+Location: features/OMAN_Application.feature:177
+ASSERT FAILED: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Assign AWB to the job manually
+    Given I launch the OMAN browser ... passed in 3.670s
+    When I open the OMAN login page ... passed in 26.485s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 5.469s
+    And I click the OMAN SignIn button ... passed in 3.507s
+    And I should see the OMAN HOME page ... passed in 48.214s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.280s
+    And I search for Job Maintenance in the sidebar ... passed in 1.042s
+    And I click on Export Job Maintenance ... passed in 2.296s
+    And I should see the Export Job List label ... failed in 61.352s
+    And Click on Edit button on Export Job List ... skipped in 0.000s
+    And Click on Export ASSIGN AWB button ... skipped in 0.000s
+    And Select the required Airline for Export ... skipped in 0.000s
+    And Enter the MAWB number ... skipped in 0.000s
+    And Click on Export Assign AWB SAVE button ... skipped in 0.000s
+    And Check the Completed Job Details status ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Assign AWB from stock module (Contractual, Agent uploaded) - ACI, Quick and full job" status="failed" time="138.667"><failure type="AssertionError" message="Message: element click intercepted: Element &lt;div _ngcontent-ng-cli-universal-c417337384=&quot;&quot; class=&quot;sidebar-toggler-box flex-grow-0&quot;&gt;...&lt;/div&gt; is not clickable at point (26, 105). Other element would receive the click: &lt;div _ngcontent-ng-cli-universal-c2720958613=&quot;&quot; class=&quot;ngx-spinner-overlay ng-tns-c2720958613-0 ng-trigger ng-trigger-fadeIn ng-star-inserted&quot; style=&quot;background-color: rgba(97, 110, 124, 0.35); z-index: 99999; position: fixed; opacity: 1;&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=143.0.7499.41); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6cf8ef&#10;&#09;0x6cdbdc&#10;&#09;0x6cb6c2&#10;&#09;0x6ca945&#10;&#09;0x6bf1c8&#10;&#09;0x6eb4ec&#10;&#09;0x6bec34&#10;&#09;0x6eb6a4&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I hover over the OMAN sidebar to expand it ... failed in 1.360s
+Location: features/OMAN_Application.feature:190
+ASSERT FAILED: Message: element click intercepted: Element <div _ngcontent-ng-cli-universal-c417337384="" class="sidebar-toggler-box flex-grow-0">...</div> is not clickable at point (26, 105). Other element would receive the click: <div _ngcontent-ng-cli-universal-c2720958613="" class="ngx-spinner-overlay ng-tns-c2720958613-0 ng-trigger ng-trigger-fadeIn ng-star-inserted" style="background-color: rgba(97, 110, 124, 0.35); z-index: 99999; position: fixed; opacity: 1;">...</div>
+  (Session info: chrome=143.0.7499.41); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6cf8ef
+	0x6cdbdc
+	0x6cb6c2
+	0x6ca945
+	0x6bf1c8
+	0x6eb4ec
+	0x6bec34
+	0x6eb6a4
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Assign AWB from stock module (Contractual, Agent uploaded) - ACI, Quick and full job
+    Given I launch the OMAN browser ... passed in 3.922s
+    When I open the OMAN login page ... passed in 46.956s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 8.805s
+    And I click the OMAN SignIn button ... passed in 5.151s
+    And I should see the OMAN HOME page ... passed in 72.473s
+    And I hover over the OMAN sidebar to expand it ... failed in 1.360s
+    And I search for Job Maintenance in the sidebar ... skipped in 0.000s
+    And I click on Export Job Maintenance ... skipped in 0.000s
+    And I should see the Export Job List label ... skipped in 0.000s
+    And Click on Edit button on Export Job List ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Verify the presence of Export Job Maintenance" status="passed" time="157.907"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Verify the presence of Export Job Maintenance
+    Given I launch the OMAN browser ... passed in 5.793s
+    When I open the login page ... passed in 58.137s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 8.848s
+    And I click the OMAN SignIn button ... passed in 4.949s
+    And I should see the OMAN HOME page ... passed in 27.530s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.184s
+    And I search for Job Maintenance in the sidebar ... passed in 0.690s
+    And I click on Export Job Maintenance ... passed in 2.218s
+    And I should see the Export Job List label ... passed in 49.558s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Verify that user can navigate to Create Quick AWB page" status="passed" time="77.171"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Verify that user can navigate to Create Quick AWB page
+    Given I launch the OMAN browser ... passed in 4.059s
+    When I open the login page ... passed in 3.242s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 11.689s
+    And I click the OMAN SignIn button ... passed in 4.418s
+    And I should see the OMAN HOME page ... passed in 15.548s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.560s
+    And I search for Job Maintenance in the sidebar ... passed in 0.654s
+    And I click on Export Job Maintenance ... passed in 2.223s
+    And I should see the Export Job List label ... passed in 26.070s
+    Then I click the "+" button to add a new job ... passed in 5.599s
+    Then I should see the Create Quick AWB page ... passed in 3.109s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Verify that user can Create Export Quick AWB page" status="passed" time="120.515"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Verify that user can Create Export Quick AWB page
+    Given I launch the OMAN browser ... passed in 3.481s
+    When I open the login page ... passed in 20.749s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.382s
+    And I click the OMAN SignIn button ... passed in 5.082s
+    And I should see the OMAN HOME page ... passed in 15.798s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.570s
+    And I search for Job Maintenance in the sidebar ... passed in 0.774s
+    And I click on Export Job Maintenance ... passed in 2.215s
+    And I should see the Export Job List label ... passed in 29.395s
+    Then I click the "+" button to add a new job ... passed in 5.485s
+    Then I should see the Create Quick AWB page ... passed in 3.199s
+    And I enter "157" in the Prefix field ... passed in 4.048s
+    And I enter AWB No in the MAWB No. field ... passed in 1.261s
+    And I enter "10" in the NoP field ... passed in 1.088s
+    And I enter "100" in the Gr Wt field ... passed in 1.133s
+    And I enter "1122" in the fltNo field ... passed in 0.765s
+    And I enter Flt date in the Flt date field ... passed in 1.613s
+    And I enter "PERISHABLE" in the Nature of Goods field ... passed in 3.577s
+    And I enter "PERISHABLE" in the Commodity field ... passed in 5.022s
+    And I select "PERISHABLE" from the SHC dropdown ... passed in 6.160s
+    And I select "SHIVAJI" in the Destination dropdown ... passed in 5.550s
+    When I click on Create Quick AWB SAVE button ... passed in 1.168s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+INSIDE Shipment Listing PAGE
+✅ Selected Prefix: 157
+Generated Air Way Bill Number: 64145675
+Entered Nature of Goods: PERISHABLE
+✅ Quick AWB SAVE button clicked
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture Quick AWB - Direct" status="passed" time="71.83"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture Quick AWB - Direct
+    Given I launch the OMAN browser ... passed in 10.344s
+    When I open the login page ... passed in 12.246s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 1.903s
+    And I click the OMAN SignIn button ... passed in 4.837s
+    And I should see the OMAN HOME page ... passed in 13.047s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.748s
+    And I search for Job Maintenance in the sidebar ... passed in 0.749s
+    And I click on Export Job Maintenance ... passed in 2.305s
+    And I should see the Export Job List label ... passed in 25.651s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture shipment details using ACI- Direct" status="error" time="93.894"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And Click on Export ACI link ... error in 20.494s
+Location: features/OMAN_Application.feature:292
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 830, in step_export_aci_link
+    context.page.click_export_aci()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 1858, in click_export_aci
+    self.click(self.EXPORT_ACI_LINK)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 1826, in click
+    self.wait.until(EC.element_to_be_clickable(locator)).click()
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture shipment details using ACI- Direct
+    Given I launch the OMAN browser ... passed in 3.322s
+    When I open the login page ... passed in 15.819s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.464s
+    And I click the OMAN SignIn button ... passed in 4.469s
+    And I should see the OMAN HOME page ... passed in 17.727s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.272s
+    And I search for Job Maintenance in the sidebar ... passed in 0.644s
+    And I click on Export Job Maintenance ... passed in 2.204s
+    And I should see the Export Job List label ... passed in 25.479s
+    And Click on Export ACI link ... error in 20.494s
+    And Enter ACI Prefix ... skipped in 0.000s
+    And Enter ACI AWB number ... skipped in 0.000s
+    And Enter ACI Destination ... skipped in 0.000s
+    And Enter ACI Pieces ... skipped in 0.000s
+    And Enter ACI Weight ... skipped in 0.000s
+    And Enter ACI SHC ... skipped in 0.000s
+    And Enter ACI Commodity ... skipped in 0.000s
+    And Enter ACI HSCC ... skipped in 0.000s
+    And Enter Cargo Description ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture shipment details using job - Direct" status="passed" time="69.732"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture shipment details using job - Direct
+    Given I launch the OMAN browser ... passed in 3.673s
+    When I open the login page ... passed in 12.240s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 1.860s
+    And I click the OMAN SignIn button ... passed in 4.405s
+    And I should see the OMAN HOME page ... passed in 22.571s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.401s
+    And I search for Job Maintenance in the sidebar ... passed in 0.724s
+    And I click on Export Job Maintenance ... passed in 2.247s
+    And I should see the Export Job List label ... passed in 21.611s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture Quick AWB - Consol" status="passed" time="72.407"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture Quick AWB - Consol
+    Given I launch the OMAN browser ... passed in 3.732s
+    When I open the login page ... passed in 13.556s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.678s
+    And I click the OMAN SignIn button ... passed in 4.435s
+    And I should see the OMAN HOME page ... passed in 13.106s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.373s
+    And I search for Job Maintenance in the sidebar ... passed in 0.643s
+    And I click on Export Job Maintenance ... passed in 2.206s
+    And I should see the Export Job List label ... passed in 30.678s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture shipment details using ACI- Consol" status="passed" time="95.74"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture shipment details using ACI- Consol
+    Given I launch the OMAN browser ... passed in 9.879s
+    When I open the login page ... passed in 3.434s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 21.906s
+    And I click the OMAN SignIn button ... passed in 4.594s
+    And I should see the OMAN HOME page ... passed in 16.825s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.450s
+    And I search for Job Maintenance in the sidebar ... passed in 0.716s
+    And I click on Export Job Maintenance ... passed in 2.194s
+    And I should see the Export Job List label ... passed in 35.742s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture shipment details using job - Consol" status="passed" time="83.531"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture shipment details using job - Consol
+    Given I launch the OMAN browser ... passed in 3.290s
+    When I open the login page ... passed in 17.971s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.142s
+    And I click the OMAN SignIn button ... passed in 4.682s
+    And I should see the OMAN HOME page ... passed in 16.259s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.425s
+    And I search for Job Maintenance in the sidebar ... passed in 0.670s
+    And I click on Export Job Maintenance ... passed in 2.229s
+    And I should see the Export Job List label ... passed in 35.863s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="PA able to configure dashboard" status="passed" time="43.836"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: PA able to configure dashboard
+    Given I launch the OMAN browser ... passed in 3.474s
+    When I open the login page ... passed in 20.708s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.323s
+    And I click the OMAN SignIn button ... passed in 4.760s
+    And I should see the OMAN HOME page ... passed in 11.668s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.903s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Check if values are reflecting correctly for configured dashboard" status="passed" time="45.696"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check if values are reflecting correctly for configured dashboard
+    Given I launch the OMAN browser ... passed in 4.012s
+    When I open the login page ... passed in 4.254s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 14.594s
+    And I click the OMAN SignIn button ... passed in 4.420s
+    And I should see the OMAN HOME page ... passed in 17.999s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.417s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Verify OMAN Freight Forwarder Login" status="passed" time="79.8"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Verify OMAN Freight Forwarder Login
+    Given I launch the OMAN browser ... passed in 12.409s
+    When I open the login page ... passed in 14.670s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.534s
+    And I click the OMAN SignIn button ... passed in 4.333s
+    And I should see the OMAN HOME page ... passed in 14.570s
+    And I hover over the OMAN sidebar to expand it ... passed in 1.067s
+    And I search for Job Maintenance in the sidebar ... passed in 0.678s
+    And I click on Export Job Maintenance ... passed in 2.218s
+    And I should see the Export Job List label ... passed in 21.009s
+    And Click on Export New Job button ... passed in 5.312s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Invoice generated for platform charges in ACS" status="passed" time="89.249"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Invoice generated for platform charges in ACS
+    Given I launch the OMAN browser ... passed in 3.477s
+    When I open the login page ... passed in 16.642s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.540s
+    And I click the OMAN SignIn button ... passed in 5.056s
+    And I should see the OMAN HOME page ... passed in 14.934s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.241s
+    And I search for Job Maintenance in the sidebar ... passed in 1.854s
+    And I click on Export Job Maintenance ... passed in 2.286s
+    And I should see the Export Job List label ... passed in 36.675s
+    And Click on Export New Job button ... passed in 5.544s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to view and print Invoice" status="passed" time="100.223"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to view and print Invoice
+    Given I launch the OMAN browser ... passed in 3.822s
+    When I open the login page ... passed in 12.089s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.178s
+    And I click the OMAN SignIn button ... passed in 4.376s
+    And I should see the OMAN HOME page ... passed in 26.406s
+    And I hover over the OMAN sidebar to expand it ... passed in 1.065s
+    And I search for Job Maintenance in the sidebar ... passed in 0.908s
+    And I click on Export Job Maintenance ... passed in 2.218s
+    And I should see the Export Job List label ... passed in 41.814s
+    And Click on Export New Job button ... passed in 5.347s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to view shipment details" status="passed" time="77.049"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to view shipment details
+    Given I launch the OMAN browser ... passed in 3.623s
+    When I open the login page ... passed in 14.358s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.145s
+    And I click the OMAN SignIn button ... passed in 4.318s
+    And I should see the OMAN HOME page ... passed in 20.251s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.287s
+    And I search for Job Maintenance in the sidebar ... passed in 0.748s
+    And I click on Export Job Maintenance ... passed in 2.223s
+    And I should see the Export Job List label ... passed in 23.579s
+    And Click on Export New Job button ... passed in 5.517s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to print AWB copy" status="passed" time="80.331"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to print AWB copy
+    Given I launch the OMAN browser ... passed in 13.641s
+    When I open the login page ... passed in 13.808s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.330s
+    And I click the OMAN SignIn button ... passed in 4.321s
+    And I should see the OMAN HOME page ... passed in 13.391s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.853s
+    And I search for Job Maintenance in the sidebar ... passed in 0.703s
+    And I click on Export Job Maintenance ... passed in 2.208s
+    And I should see the Export Job List label ... passed in 23.606s
+    And Click on Export New Job button ... passed in 5.470s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to manually create and save HAWB" status="passed" time="89.657"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to manually create and save HAWB
+    Given I launch the OMAN browser ... passed in 3.449s
+    When I open the login page ... passed in 16.106s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.128s
+    And I click the OMAN SignIn button ... passed in 4.490s
+    And I should see the OMAN HOME page ... passed in 18.074s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.201s
+    And I search for Job Maintenance in the sidebar ... passed in 0.661s
+    And I click on Export Job Maintenance ... passed in 2.215s
+    And I should see the Export Job List label ... passed in 36.026s
+    And Click on Export New Job button ... passed in 5.307s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to view shipment journey" status="passed" time="84.559"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to view shipment journey
+    Given I launch the OMAN browser ... passed in 3.899s
+    When I open the login page ... passed in 12.751s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.357s
+    And I click the OMAN SignIn button ... passed in 5.254s
+    And I should see the OMAN HOME page ... passed in 19.902s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.363s
+    And I search for Job Maintenance in the sidebar ... passed in 0.703s
+    And I click on Export Job Maintenance ... passed in 4.066s
+    And I should see the Export Job List label ... passed in 29.909s
+    And Click on Export New Job button ... passed in 5.355s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to cancel job (in scenario where FF has created imports job manually)" status="passed" time="80.919"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to cancel job (in scenario where FF has created imports job manually)
+    Given I launch the OMAN browser ... passed in 3.812s
+    When I open the login page ... passed in 3.279s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 14.255s
+    And I click the OMAN SignIn button ... passed in 5.180s
+    And I should see the OMAN HOME page ... passed in 17.117s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.186s
+    And I search for Job Maintenance in the sidebar ... passed in 0.687s
+    And I click on Export Job Maintenance ... passed in 2.217s
+    And I should see the Export Job List label ... passed in 28.688s
+    And Click on Export New Job button ... passed in 5.498s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Submit to GHA" status="passed" time="112.46"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Submit to GHA
+    Given I launch the OMAN browser ... passed in 13.871s
+    When I open the login page ... passed in 14.436s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 4.032s
+    And I click the OMAN SignIn button ... passed in 3.536s
+    And I should see the OMAN HOME page ... passed in 34.713s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.509s
+    And I search for Job Maintenance in the sidebar ... passed in 0.739s
+    And I click on Export Job Maintenance ... passed in 2.199s
+    And I should see the Export Job List label ... passed in 33.133s
+    And Click on Export New Job button ... passed in 5.292s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Create Stock inventory" status="passed" time="80.519"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Create Stock inventory
+    Given I launch the OMAN browser ... passed in 3.648s
+    When I open the OMAN login page ... passed in 12.117s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.969s
+    And I click the OMAN SignIn button ... passed in 4.274s
+    And I should see the OMAN HOME page ... passed in 27.415s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.526s
+    And I search for Stocks in the sidebar ... passed in 0.458s
+    And I click on Stocks and navigate to Stock Management ... passed in 2.210s
+    And I should see Available Stock page ... passed in 17.540s
+    And I click on Create Document button on Available Stock page ... passed in 5.295s
+    And I should see the Create Stock page ... passed in 3.067s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Create Stock label is visible
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Associate Airline and FF" status="passed" time="85.222"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Associate Airline and FF
+    Given I launch the OMAN browser ... passed in 3.895s
+    When I open the login page ... passed in 15.588s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 4.407s
+    And I click the OMAN SignIn button ... passed in 4.336s
+    And I should see the OMAN HOME page ... passed in 20.306s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.427s
+    And I search for Job Maintenance in the sidebar ... passed in 0.859s
+    And I click on Export Job Maintenance ... passed in 2.912s
+    And I should see the Export Job List label ... passed in 27.118s
+    And Click on Export New Job button ... passed in 5.374s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Allocate stock to FF" status="passed" time="116.323"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Allocate stock to FF
+    Given I launch the OMAN browser ... passed in 3.564s
+    When I open the login page ... passed in 15.755s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.358s
+    And I click the OMAN SignIn button ... passed in 5.167s
+    And I should see the OMAN HOME page ... passed in 33.394s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.802s
+    And I search for Job Maintenance in the sidebar ... passed in 0.738s
+    And I click on Export Job Maintenance ... passed in 2.243s
+    And I should see the Export Job List label ... passed in 46.934s
+    And Click on Export New Job button ... passed in 5.368s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Perform stock operations (withdraw stock, void stock, etc.)" status="passed" time="110.693"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Perform stock operations (withdraw stock, void stock, etc.)
+    Given I launch the OMAN browser ... passed in 12.480s
+    When I open the login page ... passed in 15.513s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.390s
+    And I click the OMAN SignIn button ... passed in 5.177s
+    And I should see the OMAN HOME page ... passed in 28.691s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.451s
+    And I search for Job Maintenance in the sidebar ... passed in 0.737s
+    And I click on Export Job Maintenance ... passed in 2.208s
+    And I should see the Export Job List label ... passed in 37.657s
+    And Click on Export New Job button ... passed in 5.389s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="View Stock status" status="passed" time="112.907"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: View Stock status
+    Given I launch the OMAN browser ... passed in 3.669s
+    When I open the login page ... passed in 21.364s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.855s
+    And I click the OMAN SignIn button ... passed in 4.475s
+    And I should see the OMAN HOME page ... passed in 24.167s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.774s
+    And I search for Job Maintenance in the sidebar ... passed in 0.656s
+    And I click on Export Job Maintenance ... passed in 2.208s
+    And I should see the Export Job List label ... passed in 46.389s
+    And Click on Export New Job button ... passed in 5.350s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Send stock fullfillment reqeuest" status="passed" time="126.898"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Send stock fullfillment reqeuest
+    Given I launch the OMAN browser ... passed in 3.643s
+    When I open the login page ... passed in 16.014s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.916s
+    And I click the OMAN SignIn button ... passed in 5.123s
+    And I should see the OMAN HOME page ... passed in 40.694s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.233s
+    And I search for Job Maintenance in the sidebar ... passed in 0.854s
+    And I click on Export Job Maintenance ... passed in 3.479s
+    And I should see the Export Job List label ... passed in 47.655s
+    And Click on Export New Job button ... passed in 5.287s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Respond to stock fullfillment request" status="passed" time="140.758"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Respond to stock fullfillment request
+    Given I launch the OMAN browser ... passed in 3.642s
+    When I open the login page ... passed in 27.652s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.688s
+    And I click the OMAN SignIn button ... passed in 3.372s
+    And I should see the OMAN HOME page ... passed in 50.130s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.235s
+    And I search for Job Maintenance in the sidebar ... passed in 0.714s
+    And I click on Export Job Maintenance ... passed in 2.218s
+    And I should see the Export Job List label ... passed in 43.779s
+    And Click on Export New Job button ... passed in 5.328s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Send reminder" status="passed" time="143.54"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Send reminder
+    Given I launch the OMAN browser ... passed in 12.617s
+    When I open the login page ... passed in 20.895s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 4.043s
+    And I click the OMAN SignIn button ... passed in 4.568s
+    And I should see the OMAN HOME page ... passed in 50.133s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.659s
+    And I search for Job Maintenance in the sidebar ... passed in 0.661s
+    And I click on Export Job Maintenance ... passed in 2.200s
+    And I should see the Export Job List label ... passed in 42.376s
+    And Click on Export New Job button ... passed in 5.388s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="User able to create platform tariff" status="passed" time="84.011"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: User able to create platform tariff
+    Given I launch the OMAN browser ... passed in 4.785s
+    When I open the login page ... passed in 3.780s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 12.666s
+    And I click the OMAN SignIn button ... passed in 4.738s
+    And I should see the OMAN HOME page ... passed in 18.866s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.212s
+    And I search for Job Maintenance in the sidebar ... passed in 1.041s
+    And I click on Export Job Maintenance ... passed in 3.398s
+    And I should see the Export Job List label ... passed in 28.980s
+    And Click on Export New Job button ... passed in 5.545s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="User should be able to configure Airline tariff" status="passed" time="95.256"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: User should be able to configure Airline tariff
+    Given I launch the OMAN browser ... passed in 4.072s
+    When I open the login page ... passed in 17.499s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.711s
+    And I click the OMAN SignIn button ... passed in 4.811s
+    And I should see the OMAN HOME page ... passed in 28.294s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.495s
+    And I search for Job Maintenance in the sidebar ... passed in 0.854s
+    And I click on Export Job Maintenance ... passed in 2.221s
+    And I should see the Export Job List label ... passed in 29.001s
+    And Click on Export New Job button ... passed in 5.298s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+✅ Clicked Export New Job
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to book slot from shipment job (both auto created and manually created)" status="passed" time="76.445"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to book slot from shipment job (both auto created and manually created)
+    Given I launch the OMAN browser ... passed in 4.844s
+    When I open the login page ... passed in 12.766s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.625s
+    And I click the OMAN SignIn button ... passed in 4.621s
+    And I should see the OMAN HOME page ... passed in 16.715s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.184s
+    And I search for Job Maintenance in the sidebar ... passed in 1.885s
+    And I click on Export Job Maintenance ... passed in 2.222s
+    And I should see the Export Job List label ... passed in 30.583s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 Direct shipment (1 Truck)" status="passed" time="135.083"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 Direct shipment (1 Truck)
+    Given I launch the OMAN browser ... passed in 12.851s
+    When I open the login page ... passed in 19.644s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.831s
+    And I click the OMAN SignIn button ... passed in 5.014s
+    And I should see the OMAN HOME page ... passed in 40.528s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.592s
+    And I search for Job Maintenance in the sidebar ... passed in 0.677s
+    And I click on Export Job Maintenance ... passed in 2.204s
+    And I should see the Export Job List label ... passed in 50.742s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 Direct shipment (Multiple trucks)" status="passed" time="97.19"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 Direct shipment (Multiple trucks)
+    Given I launch the OMAN browser ... passed in 3.666s
+    When I open the login page ... passed in 19.296s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.820s
+    And I click the OMAN SignIn button ... passed in 4.929s
+    And I should see the OMAN HOME page ... passed in 17.567s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.204s
+    And I search for Job Maintenance in the sidebar ... passed in 0.746s
+    And I click on Export Job Maintenance ... passed in 2.223s
+    And I should see the Export Job List label ... passed in 44.739s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 consol shipment 2 HAWBS (Single truck)" status="passed" time="80.269"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 consol shipment 2 HAWBS (Single truck)
+    Given I launch the OMAN browser ... passed in 3.031s
+    When I open the login page ... passed in 19.835s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.593s
+    And I click the OMAN SignIn button ... passed in 3.283s
+    And I should see the OMAN HOME page ... passed in 18.714s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.147s
+    And I search for Job Maintenance in the sidebar ... passed in 0.628s
+    And I click on Export Job Maintenance ... passed in 2.186s
+    And I should see the Export Job List label ... passed in 29.852s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 consol shipment (Multiple trucks)" status="passed" time="107.233"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 consol shipment (Multiple trucks)
+    Given I launch the OMAN browser ... passed in 3.479s
+    When I open the login page ... passed in 23.700s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.524s
+    And I click the OMAN SignIn button ... passed in 5.258s
+    And I should see the OMAN HOME page ... passed in 15.625s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.195s
+    And I search for Job Maintenance in the sidebar ... passed in 0.958s
+    And I click on Export Job Maintenance ... passed in 2.226s
+    And I should see the Export Job List label ... passed in 53.268s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="3 shipments (Single and multiple trucks)" status="passed" time="94.263"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 3 shipments (Single and multiple trucks)
+    Given I launch the OMAN browser ... passed in 11.879s
+    When I open the login page ... passed in 12.461s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.003s
+    And I click the OMAN SignIn button ... passed in 4.845s
+    And I should see the OMAN HOME page ... passed in 21.035s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.168s
+    And I search for Job Maintenance in the sidebar ... passed in 0.632s
+    And I click on Export Job Maintenance ... passed in 2.171s
+    And I should see the Export Job List label ... passed in 39.069s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Direct part shipment booking" status="passed" time="107.772"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Direct part shipment booking
+    Given I launch the OMAN browser ... passed in 3.675s
+    When I open the login page ... passed in 14.322s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.033s
+    And I click the OMAN SignIn button ... passed in 4.263s
+    And I should see the OMAN HOME page ... passed in 29.273s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.253s
+    And I search for Job Maintenance in the sidebar ... passed in 0.609s
+    And I click on Export Job Maintenance ... passed in 2.160s
+    And I should see the Export Job List label ... passed in 51.184s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Consol part shipment booking" status="passed" time="110.283"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Consol part shipment booking
+    Given I launch the OMAN browser ... passed in 3.179s
+    When I open the login page ... passed in 14.703s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.898s
+    And I click the OMAN SignIn button ... passed in 4.494s
+    And I should see the OMAN HOME page ... passed in 45.177s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.172s
+    And I search for Job Maintenance in the sidebar ... passed in 1.097s
+    And I click on Export Job Maintenance ... passed in 2.200s
+    And I should see the Export Job List label ... passed in 36.363s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Edit VT" status="passed" time="63.492"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Edit VT
+    Given I launch the OMAN browser ... passed in 3.435s
+    When I open the login page ... passed in 12.409s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.258s
+    And I click the OMAN SignIn button ... passed in 4.561s
+    And I should see the OMAN HOME page ... passed in 15.391s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.178s
+    And I search for Job Maintenance in the sidebar ... passed in 0.588s
+    And I click on Export Job Maintenance ... passed in 2.184s
+    And I should see the Export Job List label ... passed in 22.488s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Cancel VT" status="passed" time="80.83"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Cancel VT
+    Given I launch the OMAN browser ... passed in 11.706s
+    When I open the login page ... passed in 13.298s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.088s
+    And I click the OMAN SignIn button ... passed in 4.443s
+    And I should see the OMAN HOME page ... passed in 17.682s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.178s
+    And I search for Job Maintenance in the sidebar ... passed in 0.599s
+    And I click on Export Job Maintenance ... passed in 2.169s
+    And I should see the Export Job List label ... passed in 27.667s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="VT Print" status="passed" time="65.189"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: VT Print
+    Given I launch the OMAN browser ... passed in 3.778s
+    When I open the login page ... passed in 12.967s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.543s
+    And I click the OMAN SignIn button ... passed in 4.312s
+    And I should see the OMAN HOME page ... passed in 14.569s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.172s
+    And I search for Job Maintenance in the sidebar ... passed in 0.623s
+    And I click on Export Job Maintenance ... passed in 2.184s
+    And I should see the Export Job List label ... passed in 24.041s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF and Trucker Stakeholder" status="passed" time="69.08"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF and Trucker Stakeholder
+    Given I launch the OMAN browser ... passed in 3.378s
+    When I open the login page ... passed in 13.418s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.003s
+    And I click the OMAN SignIn button ... passed in 4.256s
+    And I should see the OMAN HOME page ... passed in 11.234s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.608s
+    And I search for Job Maintenance in the sidebar ... passed in 0.698s
+    And I click on Export Job Maintenance ... passed in 2.171s
+    And I should see the Export Job List label ... passed in 30.314s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Partial Delivery of Shipment" status="passed" time="64.411"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Partial Delivery of Shipment
+    Given I launch the OMAN browser ... passed in 3.106s
+    When I open the login page ... passed in 10.945s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.018s
+    And I click the OMAN SignIn button ... passed in 4.317s
+    And I should see the OMAN HOME page ... passed in 12.107s
+    And I hover over the OMAN sidebar to expand it ... passed in 1.119s
+    And I search for Job Maintenance in the sidebar ... passed in 0.756s
+    And I click on Export Job Maintenance ... passed in 2.192s
+    And I should see the Export Job List label ... passed in 27.851s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+INSIDE Shipment Listing PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="ACS processes ACI messages and creates shipment records (FWB, FHL, FFM)." status="passed" time="64.781"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: ACS processes ACI messages and creates shipment records (FWB, FHL, FFM).
+    Given I launch the OMAN browser ... passed in 12.101s
+    When I open the login page ... passed in 3.507s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 17.663s
+    And I click the OMAN SignIn button ... passed in 4.234s
+    And I should see the OMAN HOME page ... passed in 17.410s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.166s
+    And I search for Job Maintenance in the sidebar ... passed in 0.616s
+    And I click on Import Job Maintenance ... passed in 2.179s
+    And I should see the Import Job List label ... passed in 6.905s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Data should be updated when revised messages are received" status="error" time="59.513"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.396s
+Location: features/OMAN_Application.feature:909
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Data should be updated when revised messages are received
+    Given I launch the OMAN browser ... passed in 3.599s
+    When I open the login page ... passed in 18.515s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.779s
+    And I click the OMAN SignIn button ... passed in 4.338s
+    And I should see the OMAN HOME page ... passed in 15.296s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.813s
+    And I search for Job Maintenance in the sidebar ... passed in 0.601s
+    And I click on Import Job Maintenance ... passed in 2.176s
+    And I should see the Import Job List label ... error in 10.396s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Configuration to define event until which data should be updated based on revised message" status="passed" time="49.698"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Configuration to define event until which data should be updated based on revised message
+    Given I launch the OMAN browser ... passed in 3.295s
+    When I open the login page ... passed in 3.596s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 11.872s
+    And I click the OMAN SignIn button ... passed in 4.322s
+    And I should see the OMAN HOME page ... passed in 16.581s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.183s
+    And I search for Job Maintenance in the sidebar ... passed in 0.621s
+    And I click on Import Job Maintenance ... passed in 2.173s
+    And I should see the Import Job List label ... passed in 7.055s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture awb using ACI - Direct" status="error" time="56.745"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.191s
+Location: features/OMAN_Application.feature:928
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture awb using ACI - Direct
+    Given I launch the OMAN browser ... passed in 3.056s
+    When I open the login page ... passed in 15.077s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.073s
+    And I click the OMAN SignIn button ... passed in 4.278s
+    And I should see the OMAN HOME page ... passed in 18.059s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.174s
+    And I search for Job Maintenance in the sidebar ... passed in 0.627s
+    And I click on Import Job Maintenance ... passed in 2.210s
+    And I should see the Import Job List label ... error in 10.191s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture awb using ACI - Consol" status="error" time="57.209"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.640s
+Location: features/OMAN_Application.feature:938
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture awb using ACI - Consol
+    Given I launch the OMAN browser ... passed in 7.635s
+    When I open the login page ... passed in 3.451s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 10.377s
+    And I click the OMAN SignIn button ... passed in 4.206s
+    And I should see the OMAN HOME page ... passed in 17.790s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.187s
+    And I search for Job Maintenance in the sidebar ... passed in 0.711s
+    And I click on Import Job Maintenance ... passed in 2.212s
+    And I should see the Import Job List label ... error in 10.640s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture awb using quick ACI - Direct" status="failed" time="46.883"><failure type="AssertionError" message="Message: element click intercepted: Element &lt;div _ngcontent-ng-cli-universal-c417337384=&quot;&quot; class=&quot;sidebar-toggler-box flex-grow-0&quot;&gt;...&lt;/div&gt; is not clickable at point (26, 105). Other element would receive the click: &lt;div _ngcontent-ng-cli-universal-c2720958613=&quot;&quot; class=&quot;ngx-spinner-overlay ng-tns-c2720958613-0 ng-trigger ng-trigger-fadeIn ng-star-inserted ng-animating&quot; style=&quot;background-color: rgba(97, 110, 124, 0.35); z-index: 99999; position: fixed;&quot;&gt;...&lt;/div&gt;&#10;  (Session info: chrome=143.0.7499.41); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception&#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6cf8ef&#10;&#09;0x6cdbdc&#10;&#09;0x6cb6c2&#10;&#09;0x6ca945&#10;&#09;0x6bf1c8&#10;&#09;0x6eb4ec&#10;&#09;0x6bec34&#10;&#09;0x6eb6a4&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I hover over the OMAN sidebar to expand it ... failed in 1.163s
+Location: features/OMAN_Application.feature:945
+ASSERT FAILED: Message: element click intercepted: Element <div _ngcontent-ng-cli-universal-c417337384="" class="sidebar-toggler-box flex-grow-0">...</div> is not clickable at point (26, 105). Other element would receive the click: <div _ngcontent-ng-cli-universal-c2720958613="" class="ngx-spinner-overlay ng-tns-c2720958613-0 ng-trigger ng-trigger-fadeIn ng-star-inserted ng-animating" style="background-color: rgba(97, 110, 124, 0.35); z-index: 99999; position: fixed;">...</div>
+  (Session info: chrome=143.0.7499.41); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6cf8ef
+	0x6cdbdc
+	0x6cb6c2
+	0x6ca945
+	0x6bf1c8
+	0x6eb4ec
+	0x6bec34
+	0x6eb6a4
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture awb using quick ACI - Direct
+    Given I launch the OMAN browser ... passed in 3.704s
+    When I open the login page ... passed in 13.535s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.077s
+    And I click the OMAN SignIn button ... passed in 4.728s
+    And I should see the OMAN HOME page ... passed in 21.676s
+    And I hover over the OMAN sidebar to expand it ... failed in 1.163s
+    And I search for Job Maintenance in the sidebar ... skipped in 0.000s
+    And I click on Import Job Maintenance ... skipped in 0.000s
+    And I should see the Import Job List label ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+
+INSIDE DASHBOARD PAGE
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Manually capture awb using quick ACI - Consol" status="passed" time="48.12"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Manually capture awb using quick ACI - Consol
+    Given I launch the OMAN browser ... passed in 3.271s
+    When I open the login page ... passed in 11.984s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.163s
+    And I click the OMAN SignIn button ... passed in 4.720s
+    And I should see the OMAN HOME page ... passed in 12.221s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.552s
+    And I search for Job Maintenance in the sidebar ... passed in 0.633s
+    And I click on Import Job Maintenance ... passed in 2.193s
+    And I should see the Import Job List label ... passed in 10.383s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="GHA able to view all shipments with or without flights" status="error" time="54.59"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.337s
+Location: features/OMAN_Application.feature:978
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: GHA able to view all shipments with or without flights
+    Given I launch the OMAN browser ... passed in 3.132s
+    When I open the login page ... passed in 14.271s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 1.748s
+    And I click the OMAN SignIn button ... passed in 4.301s
+    And I should see the OMAN HOME page ... passed in 17.844s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.165s
+    And I search for Job Maintenance in the sidebar ... passed in 0.615s
+    And I click on Import Job Maintenance ... passed in 2.177s
+    And I should see the Import Job List label ... error in 10.337s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="PA able to configure dashboard" status="error" time="62.545"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.141s
+Location: features/OMAN_Application.feature:992
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: PA able to configure dashboard
+    Given I launch the OMAN browser ... passed in 5.785s
+    When I open the login page ... passed in 13.687s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.786s
+    And I click the OMAN SignIn button ... passed in 4.296s
+    And I should see the OMAN HOME page ... passed in 22.799s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.203s
+    And I search for Job Maintenance in the sidebar ... passed in 0.666s
+    And I click on Import Job Maintenance ... passed in 2.182s
+    And I should see the Import Job List label ... error in 10.141s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Check if values are reflecting correctly for configured dashboard" status="passed" time="54.867"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Check if values are reflecting correctly for configured dashboard
+    Given I launch the OMAN browser ... passed in 3.878s
+    When I open the login page ... passed in 14.039s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.875s
+    And I click the OMAN SignIn button ... passed in 4.697s
+    And I should see the OMAN HOME page ... passed in 15.480s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.407s
+    And I search for Job Maintenance in the sidebar ... passed in 0.648s
+    And I click on Import Job Maintenance ... passed in 2.187s
+    And I should see the Import Job List label ... passed in 9.656s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Shipment Journey" status="passed" time="44.874"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Shipment Journey
+    Given I launch the OMAN browser ... passed in 3.738s
+    When I open the login page ... passed in 12.516s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.314s
+    And I click the OMAN SignIn button ... passed in 4.420s
+    And I should see the OMAN HOME page ... passed in 11.785s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.645s
+    And I search for Job Maintenance in the sidebar ... passed in 0.626s
+    And I click on Import Job Maintenance ... passed in 2.192s
+    And I should see the Import Job List label ... passed in 6.638s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Truck Slot Management (TSM)" status="passed" time="48.909"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Truck Slot Management (TSM)
+    Given I launch the OMAN browser ... passed in 3.728s
+    When I open the login page ... passed in 10.716s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 1.992s
+    And I click the OMAN SignIn button ... passed in 4.460s
+    And I should see the OMAN HOME page ... passed in 16.280s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.200s
+    And I search for Job Maintenance in the sidebar ... passed in 0.635s
+    And I click on Import Job Maintenance ... passed in 2.199s
+    And I should see the Import Job List label ... passed in 8.699s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Dock-In" status="passed" time="63.828"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Dock-In
+    Given I launch the OMAN browser ... passed in 10.341s
+    When I open the login page ... passed in 15.476s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.190s
+    And I click the OMAN SignIn button ... passed in 4.309s
+    And I should see the OMAN HOME page ... passed in 19.137s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.176s
+    And I search for Job Maintenance in the sidebar ... passed in 0.652s
+    And I click on Import Job Maintenance ... passed in 2.243s
+    And I should see the Import Job List label ... passed in 9.304s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Proof of delviery" status="error" time="57.123"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.067s
+Location: features/OMAN_Application.feature:1051
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Proof of delviery
+    Given I launch the OMAN browser ... passed in 3.145s
+    When I open the login page ... passed in 18.459s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 4.725s
+    And I click the OMAN SignIn button ... passed in 4.522s
+    And I should see the OMAN HOME page ... passed in 13.218s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.155s
+    And I search for Job Maintenance in the sidebar ... passed in 0.658s
+    And I click on Import Job Maintenance ... passed in 2.174s
+    And I should see the Import Job List label ... error in 10.067s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Dock-Out" status="passed" time="53.622"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Dock-Out
+    Given I launch the OMAN browser ... passed in 3.742s
+    When I open the login page ... passed in 15.114s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.230s
+    And I click the OMAN SignIn button ... passed in 4.654s
+    And I should see the OMAN HOME page ... passed in 13.451s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.481s
+    And I search for Job Maintenance in the sidebar ... passed in 0.741s
+    And I click on Import Job Maintenance ... passed in 2.264s
+    And I should see the Import Job List label ... passed in 10.945s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Dock Configuration" status="passed" time="49.952"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Dock Configuration
+    Given I launch the OMAN browser ... passed in 3.215s
+    When I open the login page ... passed in 4.708s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 10.702s
+    And I click the OMAN SignIn button ... passed in 4.538s
+    And I should see the OMAN HOME page ... passed in 15.302s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.709s
+    And I search for Job Maintenance in the sidebar ... passed in 1.017s
+    And I click on Import Job Maintenance ... passed in 2.245s
+    And I should see the Import Job List label ... passed in 7.516s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Slot Configuration" status="error" time="62.017"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.235s
+Location: features/OMAN_Application.feature:1081
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Slot Configuration
+    Given I launch the OMAN browser ... passed in 10.839s
+    When I open the login page ... passed in 12.963s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.232s
+    And I click the OMAN SignIn button ... passed in 4.280s
+    And I should see the OMAN HOME page ... passed in 17.588s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.991s
+    And I search for Job Maintenance in the sidebar ... passed in 0.683s
+    And I click on Import Job Maintenance ... passed in 2.206s
+    And I should see the Import Job List label ... error in 10.235s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Yard Check-In" status="error" time="55.295"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.072s
+Location: features/OMAN_Application.feature:1096
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Yard Check-In
+    Given I launch the OMAN browser ... passed in 4.088s
+    When I open the login page ... passed in 13.205s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.109s
+    And I click the OMAN SignIn button ... passed in 4.212s
+    And I should see the OMAN HOME page ... passed in 18.166s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.611s
+    And I search for Job Maintenance in the sidebar ... passed in 0.642s
+    And I click on Import Job Maintenance ... passed in 2.190s
+    And I should see the Import Job List label ... error in 10.072s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="ACS should auto associate shipment based on Standing/Ad-hoc instructions" status="passed" time="59.014"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: ACS should auto associate shipment based on Standing/Ad-hoc instructions
+    Given I launch the OMAN browser ... passed in 4.116s
+    When I open the login page ... passed in 4.222s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 12.558s
+    And I click the OMAN SignIn button ... passed in 4.462s
+    And I should see the OMAN HOME page ... passed in 17.208s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.181s
+    And I search for Job Maintenance in the sidebar ... passed in 1.746s
+    And I click on Import Job Maintenance ... passed in 2.169s
+    And I should see the Import Job List label ... passed in 12.352s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="ACS should auto associate shipment to agent if consignee is same as clearing agent" status="error" time="60.241"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.404s
+Location: features/OMAN_Application.feature:1179
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: ACS should auto associate shipment to agent if consignee is same as clearing agent
+    Given I launch the OMAN browser ... passed in 3.415s
+    When I open the login page ... passed in 17.087s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.179s
+    And I click the OMAN SignIn button ... passed in 4.665s
+    And I should see the OMAN HOME page ... passed in 18.385s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.191s
+    And I search for Job Maintenance in the sidebar ... passed in 0.659s
+    And I click on Import Job Maintenance ... passed in 2.256s
+    And I should see the Import Job List label ... error in 10.404s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Autocreation of registered agent as consignee in GHA consignee master" status="error" time="66.04"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.206s
+Location: features/OMAN_Application.feature:1189
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Autocreation of registered agent as consignee in GHA consignee master
+    Given I launch the OMAN browser ... passed in 7.595s
+    When I open the login page ... passed in 17.797s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.178s
+    And I click the OMAN SignIn button ... passed in 4.314s
+    And I should see the OMAN HOME page ... passed in 18.692s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.186s
+    And I search for Job Maintenance in the sidebar ... passed in 0.710s
+    And I click on Import Job Maintenance ... passed in 3.362s
+    And I should see the Import Job List label ... error in 10.206s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="IF standing instruction exist and even of consignee is a registered agent" status="error" time="69.736"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.244s
+Location: features/OMAN_Application.feature:1199
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: IF standing instruction exist and even of consignee is a registered agent
+    Given I launch the OMAN browser ... passed in 3.444s
+    When I open the login page ... passed in 12.941s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.271s
+    And I click the OMAN SignIn button ... passed in 5.146s
+    And I should see the OMAN HOME page ... passed in 31.709s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.815s
+    And I search for Job Maintenance in the sidebar ... passed in 0.898s
+    And I click on Import Job Maintenance ... passed in 2.268s
+    And I should see the Import Job List label ... error in 10.244s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="GHA is able to manually associate shipment to agent" status="passed" time="58.875"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: GHA is able to manually associate shipment to agent
+    Given I launch the OMAN browser ... passed in 3.875s
+    When I open the login page ... passed in 14.475s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.636s
+    And I click the OMAN SignIn button ... passed in 4.381s
+    And I should see the OMAN HOME page ... passed in 18.941s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.679s
+    And I search for Job Maintenance in the sidebar ... passed in 0.779s
+    And I click on Import Job Maintenance ... passed in 2.190s
+    And I should see the Import Job List label ... passed in 10.919s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="GHA is able to unassociate shipment to agent and re-associate" status="error" time="72.211"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.033s
+Location: features/OMAN_Application.feature:1219
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: GHA is able to unassociate shipment to agent and re-associate
+    Given I launch the OMAN browser ... passed in 3.608s
+    When I open the login page ... passed in 34.778s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.071s
+    And I click the OMAN SignIn button ... passed in 4.416s
+    And I should see the OMAN HOME page ... passed in 13.265s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.166s
+    And I search for Job Maintenance in the sidebar ... passed in 0.661s
+    And I click on Import Job Maintenance ... passed in 2.213s
+    And I should see the Import Job List label ... error in 10.033s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="In event of change in consignee details in AWB" status="error" time="62.696"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.347s
+Location: features/OMAN_Application.feature:1229
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: In event of change in consignee details in AWB
+    Given I launch the OMAN browser ... passed in 5.980s
+    When I open the login page ... passed in 23.647s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.248s
+    And I click the OMAN SignIn button ... passed in 4.686s
+    And I should see the OMAN HOME page ... passed in 12.114s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.714s
+    And I search for Job Maintenance in the sidebar ... passed in 0.752s
+    And I click on Import Job Maintenance ... passed in 2.208s
+    And I should see the Import Job List label ... error in 10.347s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="In scenario where FF has captured the shipment data in ACS-ACI" status="passed" time="58.828"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: In scenario where FF has captured the shipment data in ACS-ACI
+    Given I launch the OMAN browser ... passed in 3.895s
+    When I open the login page ... passed in 12.145s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.146s
+    And I click the OMAN SignIn button ... passed in 4.213s
+    And I should see the OMAN HOME page ... passed in 21.814s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.275s
+    And I search for Job Maintenance in the sidebar ... passed in 0.667s
+    And I click on Import Job Maintenance ... passed in 2.174s
+    And I should see the Import Job List label ... passed in 11.499s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="ACS should auto create shipment job once the shipment is associated to FF agent" status="passed" time="62.897"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: ACS should auto create shipment job once the shipment is associated to FF agent
+    Given I launch the OMAN browser ... passed in 4.318s
+    When I open the login page ... passed in 23.397s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.174s
+    And I click the OMAN SignIn button ... passed in 4.359s
+    And I should see the OMAN HOME page ... passed in 14.672s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.271s
+    And I search for Job Maintenance in the sidebar ... passed in 0.810s
+    And I click on Import Job Maintenance ... passed in 2.760s
+    And I should see the Import Job List label ... passed in 9.136s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to view shipment details" status="error" time="69.242"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.512s
+Location: features/OMAN_Application.feature:1264
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to view shipment details
+    Given I launch the OMAN browser ... passed in 5.002s
+    When I open the login page ... passed in 16.919s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.172s
+    And I click the OMAN SignIn button ... passed in 4.309s
+    And I should see the OMAN HOME page ... passed in 26.041s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.416s
+    And I search for Job Maintenance in the sidebar ... passed in 0.685s
+    And I click on Import Job Maintenance ... passed in 2.186s
+    And I should see the Import Job List label ... error in 10.512s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to print AWB copy" status="error" time="65.493"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.081s
+Location: features/OMAN_Application.feature:1274
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to print AWB copy
+    Given I launch the OMAN browser ... passed in 8.973s
+    When I open the login page ... passed in 13.425s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.738s
+    And I click the OMAN SignIn button ... passed in 4.454s
+    And I should see the OMAN HOME page ... passed in 21.673s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.266s
+    And I search for Job Maintenance in the sidebar ... passed in 0.690s
+    And I click on Import Job Maintenance ... passed in 2.193s
+    And I should see the Import Job List label ... error in 10.081s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to view HAWB by downloading FHL" status="passed" time="72.057"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to view HAWB by downloading FHL
+    Given I launch the OMAN browser ... passed in 3.716s
+    When I open the login page ... passed in 27.184s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.232s
+    And I click the OMAN SignIn button ... passed in 4.314s
+    And I should see the OMAN HOME page ... passed in 18.532s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.256s
+    And I search for Job Maintenance in the sidebar ... passed in 0.644s
+    And I click on Import Job Maintenance ... passed in 2.249s
+    And I should see the Import Job List label ... passed in 11.930s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to manually create and save HAWB" status="error" time="59.344"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.103s
+Location: features/OMAN_Application.feature:1294
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to manually create and save HAWB
+    Given I launch the OMAN browser ... passed in 3.337s
+    When I open the login page ... passed in 14.514s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.060s
+    And I click the OMAN SignIn button ... passed in 4.730s
+    And I should see the OMAN HOME page ... passed in 20.479s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.301s
+    And I search for Job Maintenance in the sidebar ... passed in 0.645s
+    And I click on Import Job Maintenance ... passed in 2.175s
+    And I should see the Import Job List label ... error in 10.103s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to view shipment journey" status="error" time="62.994"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.515s
+Location: features/OMAN_Application.feature:1304
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to view shipment journey
+    Given I launch the OMAN browser ... passed in 7.978s
+    When I open the login page ... passed in 16.618s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.438s
+    And I click the OMAN SignIn button ... passed in 4.378s
+    And I should see the OMAN HOME page ... passed in 16.136s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.569s
+    And I search for Job Maintenance in the sidebar ... passed in 0.997s
+    And I click on Import Job Maintenance ... passed in 3.365s
+    And I should see the Import Job List label ... error in 10.515s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to cancel job" status="error" time="67.773"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.450s
+Location: features/OMAN_Application.feature:1314
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to cancel job
+    Given I launch the OMAN browser ... passed in 6.419s
+    When I open the login page ... passed in 20.069s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.884s
+    And I click the OMAN SignIn button ... passed in 4.367s
+    And I should see the OMAN HOME page ... passed in 18.988s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.237s
+    And I search for Job Maintenance in the sidebar ... passed in 0.836s
+    And I click on Import Job Maintenance ... passed in 3.523s
+    And I should see the Import Job List label ... error in 10.450s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="User able to create platform tariff" status="error" time="71.664"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.132s
+Location: features/OMAN_Application.feature:1373
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: User able to create platform tariff
+    Given I launch the OMAN browser ... passed in 4.545s
+    When I open the login page ... passed in 12.779s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.226s
+    And I click the OMAN SignIn button ... passed in 3.285s
+    And I should see the OMAN HOME page ... passed in 34.568s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.244s
+    And I search for Job Maintenance in the sidebar ... passed in 1.055s
+    And I click on Import Job Maintenance ... passed in 2.830s
+    And I should see the Import Job List label ... error in 10.132s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF able to book slot from shipment job" status="passed" time="89.953"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF able to book slot from shipment job
+    Given I launch the OMAN browser ... passed in 4.744s
+    When I open the login page ... passed in 20.346s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.758s
+    And I click the OMAN SignIn button ... passed in 4.311s
+    And I should see the OMAN HOME page ... passed in 43.867s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.668s
+    And I search for Job Maintenance in the sidebar ... passed in 0.664s
+    And I click on Import Job Maintenance ... passed in 2.213s
+    And I should see the Import Job List label ... passed in 9.382s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 Direct shipment (1 Truck)" status="error" time="68.261"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.186s
+Location: features/OMAN_Application.feature:1398
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 Direct shipment (1 Truck)
+    Given I launch the OMAN browser ... passed in 5.837s
+    When I open the login page ... passed in 12.950s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 2.873s
+    And I click the OMAN SignIn button ... passed in 4.719s
+    And I should see the OMAN HOME page ... passed in 27.995s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.820s
+    And I search for Job Maintenance in the sidebar ... passed in 0.707s
+    And I click on Import Job Maintenance ... passed in 2.174s
+    And I should see the Import Job List label ... error in 10.186s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 Direct shipment (Multiple trucks)" status="passed" time="70.748"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 Direct shipment (Multiple trucks)
+    Given I launch the OMAN browser ... passed in 7.228s
+    When I open the login page ... passed in 14.307s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.577s
+    And I click the OMAN SignIn button ... passed in 3.523s
+    And I should see the OMAN HOME page ... passed in 27.763s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.220s
+    And I search for Job Maintenance in the sidebar ... passed in 0.877s
+    And I click on Import Job Maintenance ... passed in 2.861s
+    And I should see the Import Job List label ... passed in 10.392s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 consol shipment 2 HAWBS (Single truck)" status="error" time="55.219"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.097s
+Location: features/OMAN_Application.feature:1418
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 consol shipment 2 HAWBS (Single truck)
+    Given I launch the OMAN browser ... passed in 3.731s
+    When I open the login page ... passed in 15.955s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.276s
+    And I click the OMAN SignIn button ... passed in 4.293s
+    And I should see the OMAN HOME page ... passed in 13.387s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.218s
+    And I search for Job Maintenance in the sidebar ... passed in 0.915s
+    And I click on Import Job Maintenance ... passed in 3.347s
+    And I should see the Import Job List label ... error in 10.097s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="1 consol shipment (Multiple trucks)" status="passed" time="70.428"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 1 consol shipment (Multiple trucks)
+    Given I launch the OMAN browser ... passed in 5.796s
+    When I open the login page ... passed in 19.749s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.184s
+    And I click the OMAN SignIn button ... passed in 4.389s
+    And I should see the OMAN HOME page ... passed in 20.636s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.217s
+    And I search for Job Maintenance in the sidebar ... passed in 1.059s
+    And I click on Import Job Maintenance ... passed in 4.931s
+    And I should see the Import Job List label ... passed in 10.467s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="3 shipments (Single and multiple trucks)" status="error" time="86.326"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.205s
+Location: features/OMAN_Application.feature:1438
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: 3 shipments (Single and multiple trucks)
+    Given I launch the OMAN browser ... passed in 6.746s
+    When I open the login page ... passed in 24.051s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 10.293s
+    And I click the OMAN SignIn button ... passed in 4.356s
+    And I should see the OMAN HOME page ... passed in 26.937s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.714s
+    And I search for Job Maintenance in the sidebar ... passed in 0.717s
+    And I click on Import Job Maintenance ... passed in 2.307s
+    And I should see the Import Job List label ... error in 10.205s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Direct part shipment booking" status="error" time="85.644"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.297s
+Location: features/OMAN_Application.feature:1448
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Direct part shipment booking
+    Given I launch the OMAN browser ... passed in 13.515s
+    When I open the login page ... passed in 22.974s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 7.778s
+    And I click the OMAN SignIn button ... passed in 4.542s
+    And I should see the OMAN HOME page ... passed in 21.844s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.501s
+    And I search for Job Maintenance in the sidebar ... passed in 1.928s
+    And I click on Import Job Maintenance ... passed in 2.265s
+    And I should see the Import Job List label ... error in 10.297s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Consol part shipment booking" status="error" time="79.952"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.829s
+Location: features/OMAN_Application.feature:1458
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Consol part shipment booking
+    Given I launch the OMAN browser ... passed in 4.186s
+    When I open the login page ... passed in 17.584s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.113s
+    And I click the OMAN SignIn button ... passed in 4.341s
+    And I should see the OMAN HOME page ... passed in 36.376s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.585s
+    And I search for Job Maintenance in the sidebar ... passed in 0.708s
+    And I click on Import Job Maintenance ... passed in 2.230s
+    And I should see the Import Job List label ... error in 10.829s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="FF and Trucker Stakeholder" status="passed" time="59.92"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: FF and Trucker Stakeholder
+    Given I launch the OMAN browser ... passed in 4.171s
+    When I open the login page ... passed in 15.803s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 5.828s
+    And I click the OMAN SignIn button ... passed in 3.402s
+    And I should see the OMAN HOME page ... passed in 16.484s
+    And I hover over the OMAN sidebar to expand it ... passed in 0.876s
+    And I search for Job Maintenance in the sidebar ... passed in 0.732s
+    And I click on Import Job Maintenance ... passed in 2.222s
+    And I should see the Import Job List label ... passed in 10.402s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="Partial Delivery of Shipment" status="error" time="67.248"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.232s
+Location: features/OMAN_Application.feature:1507
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Partial Delivery of Shipment
+    Given I launch the OMAN browser ... passed in 4.794s
+    When I open the login page ... passed in 14.081s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.380s
+    And I click the OMAN SignIn button ... passed in 4.480s
+    And I should see the OMAN HOME page ... passed in 26.164s
+    And I hover over the OMAN sidebar to expand it ... passed in 1.084s
+    And I search for Job Maintenance in the sidebar ... passed in 0.785s
+    And I click on Import Job Maintenance ... passed in 2.248s
+    And I should see the Import Job List label ... error in 10.232s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase><testcase classname="OMAN_Application.Oman Application All features" name="iPad Testing" status="error" time="87.616"><error type="TimeoutException" message="Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;0x8912d3&#10;&#09;0x891314&#10;&#09;0x67e6dd&#10;&#09;0x6c93a5&#10;&#09;0x6c977b&#10;&#09;0x710382&#10;&#09;0x6eb534&#10;&#09;0x70db13&#10;&#09;0x6eb2e6&#10;&#09;0x6bd321&#10;&#09;0x6be1d4&#10;&#09;0xae5314&#10;&#09;0xae08cb&#10;&#09;0xafd1aa&#10;&#09;0x8ab1d8&#10;&#09;0x8b31dd&#10;&#09;0x8995d8&#10;&#09;0x899799&#10;&#09;0x883b28&#10;&#09;0x77147ba9&#10;&#09;0x77c3c3ab&#10;&#09;0x77c3c32f">
+<![CDATA[
+Failing step: And I should see the Import Job List label ... error in 10.254s
+Location: features/OMAN_Application.feature:1527
+Traceback (most recent call last):
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\model.py", line 1991, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\behave\matchers.py", line 105, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\OMAN_steps.py", line 200, in step_impl
+    assert context.page.check_Imports_Job_List_Label()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Harshad\Automation\OMAN\pages\Actions\OMAN\OMAN_page.py", line 274, in check_Imports_Job_List_Label
+    element = self.wait.until(
+        EC.presence_of_element_located((By.XPATH, "//span[contains(normalize-space(), 'Import Job List')]"))
+    )
+  File "C:\Users\harshad.apraj\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x8912d3
+	0x891314
+	0x67e6dd
+	0x6c93a5
+	0x6c977b
+	0x710382
+	0x6eb534
+	0x70db13
+	0x6eb2e6
+	0x6bd321
+	0x6be1d4
+	0xae5314
+	0xae08cb
+	0xafd1aa
+	0x8ab1d8
+	0x8b31dd
+	0x8995d8
+	0x899799
+	0x883b28
+	0x77147ba9
+	0x77c3c3ab
+	0x77c3c32f
+
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: iPad Testing
+    Given I launch the OMAN browser ... passed in 9.011s
+    When I open the login page ... passed in 12.259s
+    And I enter valid OMAN Freight Forwarder username and password ... passed in 3.912s
+    And I click the OMAN SignIn button ... passed in 4.480s
+    And I should see the OMAN HOME page ... passed in 41.689s
+    And I hover over the OMAN sidebar to expand it ... passed in 1.101s
+    And I search for Job Maintenance in the sidebar ... passed in 0.943s
+    And I click on Import Job Maintenance ... passed in 3.967s
+    And I should see the Import Job List label ... error in 10.254s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+
+INSIDE DASHBOARD PAGE
+✅ Sidebar toggle button clicked successfully.
+🔍 Trying to enter 'search_text' in the LCCT sidebar search...
+✅ Entered 'search_text' in sidebar search.
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+]]>
+</system-err></testcase></testsuite>

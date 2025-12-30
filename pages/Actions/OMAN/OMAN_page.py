@@ -144,7 +144,7 @@ class OMANPage:
     #         print(f"INSIDE DASHBOARD PAGE") 
     #         return self.driver.find_element(*Locators.OMAN_dashboard_header).is_displayed()
     #     except Exception as e:
-    #         print(f"Dashboard NOT found: {e}")
+    #         raise AssertionError(str(e))  # ✅ CORRECT
     #     return False
     
     def is_OMAN_dashboard_displayed(self):
@@ -164,7 +164,7 @@ class OMANPage:
             return self.driver.find_element(*Locators.OMAN_dashboard_header).is_displayed()
 
         except Exception as e:
-            print(f"Dashboard NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
             return False
 
     def is_adhoc_requests_label_displayed(self):
@@ -197,7 +197,14 @@ class OMANPage:
             oneY_btn.click()
             time.sleep(3)
         except Exception as e:
-            raise Exception(f"❌ Failed to click 1Y button: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
+        
+    def click_Dashboard_feature(self):
+        go_to_export = self.wait.until(
+            EC.element_to_be_clickable((By.XPATH,"//h1[normalize-space()='Ad-hoc Requests']/ancestor::div//a[normalize-space()='GO TO Export']"))
+        )
+        go_to_export.click()
+ 
 
     def LCCT_expand_sidebar(self):
         try:
@@ -206,7 +213,7 @@ class OMANPage:
             toggle_btn.click()
             print("✅ Sidebar toggle button clicked successfully.")
         except Exception as e:
-            print(f"❌ Failed to click sidebar toggle: {e}")            
+            raise AssertionError(str(e))  # ✅ CORRECT           
 
 
     def enter_text_in_LCCT_sidebar_search(self, search_text):
@@ -231,6 +238,15 @@ class OMANPage:
             oneY_btn.click()
             time.sleep(2)
         except Exception as e:
+            raise AssertionError(str(e))  # ✅ CORRECT 
+
+    def messaging_tracker(self):
+        try:
+            wait = WebDriverWait(self.driver, 60)
+            oneY_btn = wait.until(EC.element_to_be_clickable(Locators.Messaging_Tracker))
+            oneY_btn.click()
+            time.sleep(20)
+        except Exception as e:
             print(f"❌ Failed to click Exports shipment button: {e}") 
 
     def search_stocks(self):
@@ -240,7 +256,7 @@ class OMANPage:
             oneY_btn.click()
             time.sleep(2)
         except Exception as e:
-            print(f"❌ Failed to click Exports shipment button: {e}") 
+            raise AssertionError(str(e))  # ✅ CORRECT 
 
     def imports_job_maintenance(self):
         try:
@@ -250,7 +266,7 @@ class OMANPage:
             oneY_btn.click()
             time.sleep(2)
         except Exception as e:
-            print(f"❌ Failed to click Exports shipment button: {e}") 
+            raise AssertionError(str(e))  # ✅ CORRECT 
 
     def check_Imports_Job_List_Label(self):
         # xpath = "//span[contains(normalize-space(), 'Import Job List')]"
@@ -275,6 +291,28 @@ class OMANPage:
                 element
             )
 
+    def check_Messaging_Tracker_Label(self):
+        # xpath = "//span[contains(normalize-space(), 'Import Job List')]"
+        # Ensure element exists in DOM
+        element = self.wait.until(
+            EC.presence_of_element_located((By.XPATH, "//strong[normalize-space()='Messaging Tracker']"))
+        )
+
+        # Force scroll into view
+        self.driver.execute_script("arguments[0].scrollIntoView(true);", element)
+
+        # Force Selenium to WAIT until it's visible (not just present)
+        try:
+            visible = self.wait.until(
+                EC.visibility_of_element_located((By.XPATH, "//strong[normalize-space()='Messaging Tracker']"))
+            )
+            return True
+        except:
+            # Last fallback: use JS getBoundingClientRect()
+            return self.driver.execute_script(
+                "var r = arguments[0].getBoundingClientRect(); return (r.width > 0 && r.height > 0);",
+                element
+            )
     
     def click_oman_new_job_button(self):
         self.driver.find_element(*Locators.OMAN_create_new_job).click()
@@ -297,7 +335,7 @@ class OMANPage:
             print(f"INSIDE Create Quick AWB") 
             return self.driver.find_element(*Locators.OMAN_create_new_awb_header).is_displayed()
         except Exception as e:
-            print(f"Create Quick AWB NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         return False
 
     # def oman_quick_AWB_save(self):
@@ -335,26 +373,76 @@ class OMANPage:
 
         print("✅ Quick AWB SAVE button clicked")
 
+    def oman_quick_AWB_RESET(self):
+        wait = WebDriverWait(self.driver, 60)
+
+        # 1️⃣ Wait till visible
+        wait.until(
+            EC.visibility_of_element_located(Locators.Create_Quick_AWB_RESET)
+        )
+
+        # 2️⃣ Re-fetch element (avoid stale)
+        reset_btn = wait.until(
+            EC.element_to_be_clickable(Locators.Create_Quick_AWB_RESET)
+        )
+
+        # 3️⃣ Scroll into view
+        self.driver.execute_script(
+            "arguments[0].scrollIntoView({block:'center'});", reset_btn
+        )
+
+        time.sleep(0.5)
+
+        # 4️⃣ Try normal click → fallback to JS
+        try:
+            reset_btn.click()
+        except (ElementClickInterceptedException, StaleElementReferenceException):
+            self.driver.execute_script("arguments[0].click();", reset_btn)
+
+        print("✅ Quick AWB RESET button clicked")
+
+    def oman_quick_AWB_RESET_YES(self):
+        Reset_confirmation = self.wait.until(
+            EC.element_to_be_clickable(Locators.Create_Quick_AWB_RESET_YES)
+        )
+        Reset_confirmation.click()
+
+    def is_gha_populated(self, timeout=60):
+        try:
+            time.sleep(10)            
+            gha_element = WebDriverWait(self.driver, timeout).until(
+                EC.visibility_of_element_located(
+                    (By.XPATH, "//label[normalize-space()='GHA*']/ancestor::div[contains(@class,'igx-input-group')]//input")
+                )
+            )
+            # //label[normalize-space()='GHA*']/ancestor::div[contains(@class,'igx-input-group')]//input
+            gha_text = gha_element.text.strip()
+            print(f"[DEBUG] GHA value: '{gha_text}'")
+
+            return gha_text != ""
+        except TimeoutException:
+            # If element itself not found → treat as NOT populated
+            return False
 
 # ------------------------------------ DASHBOARD -------------------------------------------
 
     def check_Export_Job_List_Label(self):
         try:
             # wait until DOM ready
-            WebDriverWait(self.driver, 3600).until(
+            WebDriverWait(self.driver, 60).until(
                 lambda d: d.execute_script('return document.readyState') == 'complete'
             )
             # optional extra wait for JS async calls
             time.sleep(1)
             # START               
-            WebDriverWait(self.driver, 3600).until(
+            WebDriverWait(self.driver, 60).until(
             EC.visibility_of_element_located(Locators.Export_Job_List_Label)
             )
             time.sleep(3)
             print(f"INSIDE Shipment Listing PAGE") 
             return self.driver.find_element(*Locators.Export_Job_List_Label).is_displayed()
         except Exception as e:
-            print(f"Export Shipment Listing NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         return False
     
     def check_Export_Job_Details_Label(self):
@@ -366,7 +454,7 @@ class OMANPage:
             print(f"INSIDE Shipment Listing PAGE") 
             return self.driver.find_element(*Locators.Export_Job_Details_Label).is_displayed()
         except Exception as e:
-            print(f"Export Shipment Listing NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         return False
 
     def check_Available_Stock_Label(self):
@@ -378,7 +466,7 @@ class OMANPage:
             print(f"INSIDE Shipment Listing PAGE") 
             return self.driver.find_element(*Locators.Available_Stock_Label).is_displayed()
         except Exception as e:
-            print(f"Export Shipment Listing NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         return False
 
     def check_Create_Stock_Label(self):
@@ -390,7 +478,7 @@ class OMANPage:
             print(f"✅ Create Stock label is visible") 
             return True
         except Exception as e:
-            print(f"Export Shipment Listing NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         return False            
     
     def check_Create_Quick_AWB_Label(self):
@@ -402,7 +490,7 @@ class OMANPage:
             print(f"INSIDE Shipment Listing PAGE") 
             return self.driver.find_element(*Locators.OMAN_create_new_awb_header).is_displayed()
         except Exception as e:
-            print(f"Export Shipment Listing NOT found: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         return False    
     
     
@@ -805,8 +893,8 @@ class ExportPage:
                 return element
 
         except Exception as e:
-            print(f"[ERROR] safe_click failed: {locator} -> {str(e)}")
-            return None
+            raise AssertionError(str(e))  # ✅ CORRECT
+        return None
 
 
     # SAFE TYPE ------------------------------------------------------
@@ -900,7 +988,7 @@ class ExportPage:
             element.click()
             print("✅ Clicked: Export JOB DETAILS - FULL DATA CAPTURE")
         except Exception as e:
-            raise Exception(f"❌ Unable to click 'JOB DETAILS - FULL DATA CAPTURE': {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         
     def verify_create_export_job_header(self):
         """Verify the Create Export Job page header is displayed"""
@@ -920,7 +1008,7 @@ class ExportPage:
             assert header.is_displayed(), "Create Export Job header is not visible."
             print("✅ Verified: Create Export Job page header displayed")
         except Exception as e:
-            raise Exception(f"❌ Unable to verify Create Export Job header: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         
 
     # ---------- Shipment ----------
@@ -950,7 +1038,7 @@ class ExportPage:
             print(f"✅ Selected Export Shipper: {shipper_name}")
 
         except Exception as e:
-            raise Exception(f"❌ Unable to select Export Shipper: {e}")
+            raise AssertionError(str(e))  # ✅ CORRECT
         time.sleep(10)
 
 
@@ -1110,7 +1198,7 @@ class ExportPage:
     #             upload.send_keys(file_path)
     #             print(f"✅ Uploaded E-Docket file: {file_path}")
     #         except Exception:
-    #             print("⚠️ Upload button clicked — file input not found to auto-send file")
+    #             raise AssertionError(str(e))  # ✅ CORRECT
     #     else:
     #         print("✅ Clicked E-Docket upload (no file provided)")
 
@@ -1210,10 +1298,7 @@ class ExportPage:
                         f"EDIT did not lead to ASSIGN visibility in {max_hours} hours."
                     )
 
-                print(
-                    f"⏳ Edit not ready yet or not clickable. Retrying in {retry_interval}s "
-                    f"(Elapsed {round(elapsed/3600,2)} hours)"
-                )
+                raise AssertionError(str(e))  # ✅ CORRECT
 
                 time.sleep(retry_interval)
 

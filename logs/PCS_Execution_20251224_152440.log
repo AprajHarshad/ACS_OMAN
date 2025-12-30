@@ -1,0 +1,13 @@
+2025-12-24 15:24:40,098 | INFO | Execution Started
+2025-12-24 15:24:40,104 | INFO | Scenario Started: Check RESET button for Oman Export Quick AWB flow
+2025-12-24 15:24:43,906 | INFO | Step: I launch the OMAN browser -> passed (3.802s)
+2025-12-24 15:25:14,433 | INFO | Step: I open the OMAN login page -> passed (30.526s)
+2025-12-24 15:25:19,865 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (5.431s)
+2025-12-24 15:25:24,376 | INFO | Step: I click the OMAN SignIn button -> passed (4.509s)
+2025-12-24 15:26:06,731 | INFO | Step: I should see the OMAN HOME page -> passed (42.354s)
+2025-12-24 15:26:08,039 | INFO | Step: I hover over the OMAN sidebar to expand it -> passed (1.307s)
+2025-12-24 15:26:14,966 | INFO | Step: I search for Job Maintenance in the sidebar -> passed (6.923s)
+2025-12-24 15:26:17,198 | INFO | Step: I click on Export Job Maintenance -> passed (2.231s)
+2025-12-24 15:27:09,196 | INFO | Step: I should see the Export Job List label -> passed (51.998s)
+2025-12-24 15:27:17,314 | INFO | Step: I click the "+" button to add a new job -> error (8.117s)
+2025-12-24 15:27:17,316 | ERROR | Scenario FAILED due to skipped steps: Check RESET button for Oman Export Quick AWB flow

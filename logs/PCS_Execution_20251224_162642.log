@@ -1,0 +1,17 @@
+2025-12-24 16:26:42,727 | INFO | Execution Started
+2025-12-24 16:26:42,730 | INFO | Scenario Started: Check OMAN application with Freight Forwarder credentials
+2025-12-24 16:26:46,223 | INFO | Step: I launch the OMAN browser -> passed (3.493s)
+2025-12-24 16:26:58,264 | INFO | Step: I open the OMAN login page -> passed (12.04s)
+2025-12-24 16:27:00,298 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (2.034s)
+2025-12-24 16:27:04,874 | INFO | Step: I click the OMAN SignIn button -> passed (4.576s)
+2025-12-24 16:27:16,037 | INFO | Step: I should see the OMAN HOME page -> passed (11.162s)
+2025-12-24 16:27:16,038 | INFO | Scenario Started: Check features on Dashboard page
+2025-12-24 16:27:21,670 | INFO | Step: I launch the OMAN browser -> passed (5.631s)
+2025-12-24 16:27:32,437 | INFO | Step: I open the OMAN login page -> passed (10.767s)
+2025-12-24 16:27:36,182 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (3.744s)
+2025-12-24 16:27:40,737 | INFO | Step: I click the OMAN SignIn button -> passed (4.555s)
+2025-12-24 16:27:58,513 | INFO | Step: I should see the OMAN HOME page -> passed (17.776s)
+2025-12-24 16:28:02,735 | INFO | Step: I click the OMAN 1Y button -> passed (4.221s)
+2025-12-24 16:28:02,899 | INFO | Step: Click on Dashboard page feature -> passed (0.164s)
+2025-12-24 16:31:04,246 | INFO | Step: I should see the Export Job List label -> failed (181.346s)
+2025-12-24 16:31:04,246 | CRITICAL | HARD STOP: Step FAILED -> I should see the Export Job List label

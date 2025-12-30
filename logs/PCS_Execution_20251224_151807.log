@@ -1,0 +1,23 @@
+2025-12-24 15:18:07,431 | INFO | Execution Started
+2025-12-24 15:18:07,436 | INFO | Scenario Started: Check RESET button for Oman Export Quick AWB flow
+2025-12-24 15:18:11,126 | INFO | Step: I launch the OMAN browser -> passed (3.69s)
+2025-12-24 15:19:14,438 | INFO | Step: I open the OMAN login page -> passed (63.311s)
+2025-12-24 15:19:26,814 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (12.375s)
+2025-12-24 15:19:30,952 | INFO | Step: I click the OMAN SignIn button -> passed (4.137s)
+2025-12-24 15:21:02,578 | INFO | Step: I should see the OMAN HOME page -> passed (91.625s)
+2025-12-24 15:21:02,995 | INFO | Step: I hover over the OMAN sidebar to expand it -> passed (0.416s)
+2025-12-24 15:21:03,767 | INFO | Step: I search for Job Maintenance in the sidebar -> passed (0.771s)
+2025-12-24 15:21:06,037 | INFO | Step: I click on Export Job Maintenance -> passed (2.269s)
+2025-12-24 15:21:45,409 | INFO | Step: I should see the Export Job List label -> passed (39.371s)
+2025-12-24 15:21:50,864 | INFO | Step: I click the "+" button to add a new job -> passed (5.454s)
+2025-12-24 15:21:53,968 | INFO | Step: I should see the Create Quick AWB page -> passed (3.104s)
+2025-12-24 15:22:00,715 | INFO | Step: I enter "157" in the Prefix field -> passed (6.746s)
+2025-12-24 15:22:02,021 | INFO | Step: I enter AWB No in the MAWB No. field -> passed (1.305s)
+2025-12-24 15:22:04,147 | INFO | Step: I enter "10" in the NoP field -> passed (2.125s)
+2025-12-24 15:22:04,885 | INFO | Step: I enter "100" in the Gr Wt field -> passed (0.737s)
+2025-12-24 15:22:05,787 | INFO | Step: I enter "1122" in the fltNo field -> passed (0.902s)
+2025-12-24 15:22:07,277 | INFO | Step: I enter Flt date in the Flt date field -> passed (1.49s)
+2025-12-24 15:22:10,769 | INFO | Step: I enter "PERISHABLE" in the Nature of Goods field -> passed (3.491s)
+2025-12-24 15:22:15,789 | INFO | Step: I enter "PERISHABLE" in the Commodity field -> passed (5.019s)
+2025-12-24 15:22:17,022 | INFO | Step: I select "PERISHABLE" from the SHC dropdown -> error (1.231s)
+2025-12-24 15:22:17,030 | ERROR | Scenario FAILED due to skipped steps: Check RESET button for Oman Export Quick AWB flow

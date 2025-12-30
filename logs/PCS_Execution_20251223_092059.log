@@ -1,0 +1,101 @@
+Execution Started
+Scenario Started: Check OMAN application with Freight Forwarder credentials
+Scenario Started: Assign parameters to FDC
+Scenario Started: Send Ad-hoc rate request
+Scenario Started: Respond to Ad-hoc rate reqeust (Accept, Reject, Change scenarios)
+Scenario Started: Send Airline booking request to Airline (Manual and with flight schedule)
+Scenario Started: Respond to booking request on platform
+Scenario Started: Change/Cancel Airline booking request
+Scenario Started: Receive Airline booking response and confirmation on booking-check the status updated
+Scenario Started: Check FFR/FFA/FSUBKD message exchange and status update of booking
+Scenario Started: Check generation of FSU BKD upon booking confirmation
+Scenario Started: Assign AWB to the job manually
+Scenario Started: Assign AWB from stock module (Contractual, Agent uploaded) - ACI, Quick and full job
+Scenario Started: Verify the presence of Export Job Maintenance
+Scenario Started: Verify that user can navigate to Create Quick AWB page
+Scenario Started: Verify that user can Create Export Quick AWB page
+Scenario Started: Manually capture Quick AWB - Direct
+Scenario Started: Manually capture shipment details using ACI- Direct
+Scenario Started: Manually capture shipment details using job - Direct
+Scenario Started: Manually capture Quick AWB - Consol
+Scenario Started: Manually capture shipment details using ACI- Consol
+Scenario Started: Manually capture shipment details using job - Consol
+Scenario Started: PA able to configure dashboard
+Scenario Started: Check if values are reflecting correctly for configured dashboard
+Scenario Started: Verify OMAN Freight Forwarder Login
+Scenario Started: Invoice generated for platform charges in ACS
+Scenario Started: FF able to view and print Invoice
+Scenario Started: FF able to view shipment details
+Scenario Started: FF able to print AWB copy
+Scenario Started: FF able to manually create and save HAWB
+Scenario Started: FF able to view shipment journey
+Scenario Started: FF able to cancel job (in scenario where FF has created imports job manually)
+Scenario Started: Submit to GHA
+Scenario Started: Create Stock inventory
+Scenario Started: Associate Airline and FF
+Scenario Started: Allocate stock to FF
+Scenario Started: Perform stock operations (withdraw stock, void stock, etc.)
+Scenario Started: View Stock status
+Scenario Started: Send stock fullfillment reqeuest
+Scenario Started: Respond to stock fullfillment request
+Scenario Started: Send reminder
+Scenario Started: User able to create platform tariff
+Scenario Started: User should be able to configure Airline tariff
+Scenario Started: FF able to book slot from shipment job (both auto created and manually created)
+Scenario Started: 1 Direct shipment (1 Truck)
+Scenario Started: 1 Direct shipment (Multiple trucks)
+Scenario Started: 1 consol shipment 2 HAWBS (Single truck)
+Scenario Started: 1 consol shipment (Multiple trucks)
+Scenario Started: 3 shipments (Single and multiple trucks)
+Scenario Started: Direct part shipment booking
+Scenario Started: Consol part shipment booking
+Scenario Started: Edit VT
+Scenario Started: Cancel VT
+Scenario Started: VT Print
+Scenario Started: FF and Trucker Stakeholder
+Scenario Started: Partial Delivery of Shipment
+Scenario Started: ACS processes ACI messages and creates shipment records (FWB, FHL, FFM).
+Scenario Started: Data should be updated when revised messages are received
+Scenario Started: Configuration to define event until which data should be updated based on revised message
+Scenario Started: Manually capture awb using ACI - Direct
+Scenario Started: Manually capture awb using ACI - Consol
+Scenario Started: Manually capture awb using quick ACI - Direct
+Scenario Started: Manually capture awb using quick ACI - Consol
+Scenario Started: GHA able to view all shipments with or without flights
+Scenario Started: PA able to configure dashboard
+Scenario Started: Check if values are reflecting correctly for configured dashboard
+Scenario Started: Shipment Journey
+Scenario Started: Truck Slot Management (TSM)
+Scenario Started: Dock-In
+Scenario Started: Proof of delviery
+Scenario Started: Dock-Out
+Scenario Started: Dock Configuration
+Scenario Started: Slot Configuration
+Scenario Started: Yard Check-In
+Scenario Started: ACS should auto associate shipment based on Standing/Ad-hoc instructions
+Scenario Started: ACS should auto associate shipment to agent if consignee is same as clearing agent
+Scenario Started: Autocreation of registered agent as consignee in GHA consignee master
+Scenario Started: IF standing instruction exist and even of consignee is a registered agent
+Scenario Started: GHA is able to manually associate shipment to agent
+Scenario Started: GHA is able to unassociate shipment to agent and re-associate
+Scenario Started: In event of change in consignee details in AWB
+Scenario Started: In scenario where FF has captured the shipment data in ACS-ACI
+Scenario Started: ACS should auto create shipment job once the shipment is associated to FF agent
+Scenario Started: FF able to view shipment details
+Scenario Started: FF able to print AWB copy
+Scenario Started: FF able to view HAWB by downloading FHL
+Scenario Started: FF able to manually create and save HAWB
+Scenario Started: FF able to view shipment journey
+Scenario Started: FF able to cancel job
+Scenario Started: User able to create platform tariff
+Scenario Started: FF able to book slot from shipment job
+Scenario Started: 1 Direct shipment (1 Truck)
+Scenario Started: 1 Direct shipment (Multiple trucks)
+Scenario Started: 1 consol shipment 2 HAWBS (Single truck)
+Scenario Started: 1 consol shipment (Multiple trucks)
+Scenario Started: 3 shipments (Single and multiple trucks)
+Scenario Started: Direct part shipment booking
+Scenario Started: Consol part shipment booking
+Scenario Started: FF and Trucker Stakeholder
+Scenario Started: Partial Delivery of Shipment
+Scenario Started: iPad Testing

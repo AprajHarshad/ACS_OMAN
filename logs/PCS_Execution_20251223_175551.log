@@ -1,0 +1,18 @@
+2025-12-23 17:55:51,831 | INFO | Execution Started
+2025-12-23 17:55:51,834 | INFO | Scenario Started: Check OMAN application with Freight Forwarder credentials
+2025-12-23 17:55:55,882 | INFO | Step: I launch the OMAN browser -> passed (4.048s)
+2025-12-23 17:56:07,941 | INFO | Step: I open the OMAN login page -> passed (12.059s)
+2025-12-23 17:56:10,035 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (2.093s)
+2025-12-23 17:56:14,922 | INFO | Step: I click the OMAN SignIn button -> passed (4.887s)
+2025-12-23 17:56:28,636 | INFO | Step: I should see the OMAN HOME page -> passed (13.712s)
+2025-12-23 17:56:28,638 | INFO | Scenario Started: Check for Export Job Maintenance within OMAN application
+2025-12-23 17:56:35,813 | INFO | Step: I launch the OMAN browser -> passed (7.174s)
+2025-12-23 17:56:48,651 | INFO | Step: I open the OMAN login page -> passed (12.837s)
+2025-12-23 17:56:50,563 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (1.911s)
+2025-12-23 17:56:55,340 | INFO | Step: I click the OMAN SignIn button -> passed (4.777s)
+2025-12-23 17:57:14,569 | INFO | Step: I should see the OMAN HOME page -> passed (19.227s)
+2025-12-23 17:57:15,449 | INFO | Step: I hover over the OMAN sidebar to expand it -> passed (0.879s)
+2025-12-23 17:57:16,036 | INFO | Step: I search for Job Maintenance in the sidebar -> passed (0.586s)
+2025-12-23 17:57:18,233 | INFO | Step: I click on Export Job Maintenance -> passed (2.196s)
+2025-12-23 17:57:39,257 | INFO | Step: I should see the Export Job List label -> passed (21.024s)
+2025-12-23 18:03:24,233 | INFO | Step: Click on Edit button on Export Job List -> error (344.975s)

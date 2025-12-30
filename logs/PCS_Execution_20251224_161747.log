@@ -1,0 +1,15 @@
+2025-12-24 16:17:47,766 | INFO | Execution Started
+2025-12-24 16:17:47,770 | INFO | Scenario Started: Check for Oman Export Quick AWB flow
+2025-12-24 16:17:51,383 | INFO | Step: I launch the OMAN browser -> passed (3.612s)
+2025-12-24 16:18:05,323 | INFO | Step: I open the OMAN login page -> passed (13.934s)
+2025-12-24 16:18:07,764 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (2.44s)
+2025-12-24 16:18:12,187 | INFO | Step: I click the OMAN SignIn button -> passed (4.423s)
+2025-12-24 16:18:26,738 | INFO | Step: I should see the OMAN HOME page -> passed (14.549s)
+2025-12-24 16:18:27,715 | INFO | Step: I hover over the OMAN sidebar to expand it -> passed (0.975s)
+2025-12-24 16:18:28,295 | INFO | Step: I search for Job Maintenance in the sidebar -> passed (0.579s)
+2025-12-24 16:18:30,485 | INFO | Step: I click on Export Job Maintenance -> passed (2.19s)
+2025-12-24 16:19:00,510 | INFO | Step: I should see the Export Job List label -> passed (30.023s)
+2025-12-24 16:19:05,998 | INFO | Step: I click the "+" button to add a new job -> passed (5.487s)
+2025-12-24 16:20:06,445 | INFO | Step: I should see the Create Quick AWB page -> failed (60.445s)
+2025-12-24 16:20:06,445 | CRITICAL | HARD STOP: Step FAILED -> I should see the Create Quick AWB page
+2025-12-24 16:20:06,449 | ERROR | Scenario FAILED due to skipped steps: Check for Oman Export Quick AWB flow

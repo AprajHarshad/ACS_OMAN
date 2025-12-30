@@ -104,6 +104,11 @@ def step_impl(context):
     context.page = OMANPage(context.driver)
     context.page.click_1Y() 
 
+@when("Click on Dashboard page feature")
+def step_impl(context):
+    context.page = OMANPage(context.driver)
+    context.page.click_Dashboard_feature()   
+
 @when('I hover over the OMAN sidebar to expand it')
 def step_impl(context):
     # context.page.LCCT_expand_sidebar()      
@@ -134,11 +139,24 @@ def step_impl(context):
     context.page = OMANPage(context.driver)
     context.page.enter_text_in_LCCT_sidebar_search(search_text)    
 
+@when('I search for Messaging Tracker In in the sidebar')
+def step_impl(context):
+    search_text = "Messaging Tracker"
+    context.page = OMANPage(context.driver)
+    context.page.enter_text_in_LCCT_sidebar_search(search_text) 
+
+
 # Navigate to Export Job
 @when("I click on Export Job Maintenance")
 def step_impl(context):
     context.page = OMANPage(context.driver)
     context.page.exports_job_maintenance()
+
+# Navigate to Messaging Tracker
+@when("I click on Messaging Tracker")
+def step_impl(context):
+    context.page = OMANPage(context.driver)
+    context.page.messaging_tracker()
 
 @when("I should see the Export Job List label")
 def step_impl(context):
@@ -180,6 +198,12 @@ def step_impl(context):
 def step_impl(context):
     context.page = OMANPage(context.driver)
     assert context.page.check_Imports_Job_List_Label()
+
+@when("I should see the Messaging Tracker label")
+def step_impl(context):
+    context.page = OMANPage(context.driver)
+    assert context.page.check_Messaging_Tracker_Label()
+
 # Import 
 
 # Common START
@@ -327,8 +351,24 @@ def step_impl(context):
     context.page = OMANPage(context.driver)
     context.page.oman_quick_AWB_save()
 
-# @when("I enter Handling Location")
-# @when("I enter GHA")
+@when("I click on RESET button for Oman Export Quick AWB")
+def step_impl(context):
+    context.page = OMANPage(context.driver)
+    context.page.oman_quick_AWB_RESET()
+
+@when("I click on YES button for RESET confirmation")
+def step_impl(context):
+    context.page = OMANPage(context.driver)
+    context.page.oman_quick_AWB_RESET_YES()
+
+
+@then("GHA field should not be populated")
+def step_impl(context):
+    time.sleep(10)
+    context.page = OMANPage(context.driver)
+    assert not context.page.is_gha_populated(), \
+        "❌ GHA field is populated but should be empty"
+
 
 # Common END    
 
@@ -1044,7 +1084,7 @@ def step_click_save_job(context):
 
 
 # Ad hoc Rates
-# @when('I click on Export + Ad hoc Rate')
+# @when('I click on Export Ad hoc Rate')
 # def step_click_add_adhoc(context):
 #     ExportPage(context.driver, context).click_add_adhoc_rate()
 

@@ -1,0 +1,37 @@
+Execution Started
+Scenario Started: Check OMAN application with Freight Forwarder credentials
+Scenario Started: Send ad-hoc rate request
+Scenario Started: Respond to Ad-hoc rate reqeust (Accept, Reject, Change scenarios)
+Scenario Started: Check Export notification
+Scenario Started: Assign parameters to FDC
+Scenario Started: Send Airline booking request to Airline (Manual and with flight schedule)
+Scenario Started: Change/Cancel booking request
+Scenario Started: Receive Airline booking response and confirmation on booking-check the status updated
+Scenario Started: Check FFR/FFA/FSUBKD message exchange and status update of booking
+Scenario Started: Respond to booking request on platform
+Scenario Started: Check generation of FSU BKD upon booking confirmation
+Scenario Started: Assign AWB to the job manually
+Scenario Started: Assign AWB from stock module (Contractual, Agent uploaded) - ACI, Quick and full job
+Scenario Started: Verify the presence of Export Job Maintenance
+Scenario Started: Verify that user can navigate to Create Quick AWB page
+Scenario Started: Verify that user can Create Export Quick AWB page
+Scenario Started: Manually capture Quick AWB - Direct
+Scenario Started: Manually capture shipment details using ACI- Direct
+Scenario Started: Manually capture shipment details using job - Direct
+Scenario Started: Manually capture Quick AWB - Consol
+Scenario Started: Manually capture shipment details using ACI- Consol
+Scenario Started: Manually capture shipment details using job - Consol
+Scenario Started: PA able to configure dashboard
+Scenario Started: Check if values are reflecting correctly for configured dashboard
+Scenario Started: Verify OMAN Freight Forwarder Login
+Scenario Started: FF able to make payment using payment gateway
+Scenario Started: Invoice generated for platform charges in ACS
+Scenario Started: FF able to view and print Invoice
+Scenario Started: FF able to view shipment details
+Scenario Started: FF able to print AWB copy
+Scenario Started: FF able to manually create and save HAWB
+Scenario Started: FF able to view shipment journey
+Scenario Started: FF able to cancel job (in scenario where FF has created imports job manually)
+Scenario Started: Submit to GHA
+Scenario Started: Create Stock inventory
+Scenario Started: Associate Airline and FF

@@ -22,6 +22,7 @@ class Locators:
         LCCT_sidebar_toggle = (By.XPATH, "//div[contains(@class,'sidebar-toggler-box')]")
         EXPORT_ADHOC_REQUESTS_LABEL = (By.XPATH, "//h1[contains(@class,'new-landingpage-card-header') and contains(text(),'Ad-hoc Requests')]")
         LCCT_1Y = (By.XPATH, "//label[@for='period_Type_id3']")
+        Dashboard_feature = (By.XPATH, "//h1[normalize-space()='Ad-hoc Requests']/ancestor::div//a[normalize-space()='GO TO Export']")
         LCCT_Menu_Search = (By.XPATH, "//input[@placeholder='Search']")        
         # ========================================================================================================
         # Dashboard page  (END) 
@@ -41,6 +42,7 @@ class Locators:
         Create_Stock = (By.XPATH, "//button[.//i[contains(@class,'fa-plus')]]")
         Create_Stock_page_header = (By.XPATH, "//h5[@class='fnt-1-25rem fw-600']")
 
+        Messaging_Tracker = (By.XPATH, "(//span[normalize-space()='Messaging Tracker']/ancestor::a)[1]")
         Import_Job_Maintenance = (By.XPATH, "//ul[@class='search-sidebar-menu']//li[@title='Import']//ul//div[@class='ng-star-inserted']//span[contains(text(),'Job Maintenance')]")
         Import_Job_List_Label = (By.XPATH, "//span[@class='mt-1']")
 
@@ -60,6 +62,9 @@ class Locators:
         OMAN_Quick_AWB_SHC = (By.XPATH, "//input[@aria-expanded='true']")
 
         Create_Quick_AWB_Save = (By.XPATH, "//div[@class='col-md-12']//button[@class='new-btn-primary mr-2'][normalize-space()='Save']")
+        Create_Quick_AWB_RESET = (By.XPATH, "//div[@class='col-md-12']//button[@class='new-btn-secondary mr-2'][normalize-space()='Reset']")
+        Create_Quick_AWB_RESET_YES = (By.XPATH, "//div[@class='igx-dialog igx-toggle']//button[@class='new-btn-primary'][normalize-space()='Yes']")
+        Export_Quick_AWB_GHA = (By.XPATH, "//label[normalize-space()='GHA*']/ancestor::div[contains(@class,'igx-input-group')]//input")
         # ========================================================================================================
         # OMAN (END) 
         # ========================================================================================================

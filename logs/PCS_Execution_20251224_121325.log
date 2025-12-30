@@ -1,0 +1,10 @@
+2025-12-24 12:13:25,698 | INFO | Execution Started
+2025-12-24 12:13:25,703 | INFO | Scenario Started: Check features on Dashboard page
+2025-12-24 12:13:30,287 | INFO | Step: I launch the OMAN browser -> passed (4.584s)
+2025-12-24 12:13:42,272 | INFO | Step: I open the OMAN login page -> passed (11.984s)
+2025-12-24 12:13:44,780 | INFO | Step: I enter valid OMAN Freight Forwarder username and password -> passed (2.508s)
+2025-12-24 12:13:49,146 | INFO | Step: I click the OMAN SignIn button -> passed (4.365s)
+2025-12-24 12:14:14,890 | INFO | Step: I should see the OMAN HOME page -> passed (25.743s)
+2025-12-24 12:14:19,373 | INFO | Step: I click the OMAN 1Y button -> passed (4.482s)
+2025-12-24 12:14:19,825 | INFO | Step: Click on Dashboard page feature -> passed (0.451s)
+2025-12-24 12:15:21,135 | INFO | Step: I should see the Export Job List label -> failed (61.308s)

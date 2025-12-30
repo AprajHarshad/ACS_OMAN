@@ -1,0 +1,850 @@
+[
+    {
+        "scenario": "Check OMAN application with Freight Forwarder credentials",
+        "status": "passed",
+        "duration": 44.373,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Check features on Dashboard page",
+        "status": "failed",
+        "duration": 114.657,
+        "steps": [],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Check features on Dashboard page.png"
+    },
+    {
+        "scenario": "Assign parameters to FDC",
+        "status": "passed",
+        "duration": 250.96,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Send Ad-hoc rate request",
+        "status": "failed",
+        "duration": 175.724,
+        "steps": [
+            {
+                "name": "I click on SEND within Freight charges",
+                "status": "undefined",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Send Ad-hoc rate request.png"
+    },
+    {
+        "scenario": "Respond to Ad-hoc rate reqeust (Accept, Reject, Change scenarios)",
+        "status": "failed",
+        "duration": 44.025,
+        "steps": [
+            {
+                "name": "Click on Export ACCEPT RATE",
+                "status": "skipped",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Respond to Ad-hoc rate reqeust (Accept, Reject, Change scenarios).png"
+    },
+    {
+        "scenario": "Send Airline booking request to Airline (Manual and with flight schedule)",
+        "status": "failed",
+        "duration": 199.553,
+        "steps": [
+            {
+                "name": "Click on YES button on Confirmation popup",
+                "status": "skipped",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Send Airline booking request to Airline (Manual and with flight schedule).png"
+    },
+    {
+        "scenario": "Respond to booking request on platform",
+        "status": "failed",
+        "duration": 7.851,
+        "steps": [
+            {
+                "name": "Click on Export CONFIRM BOOKING button",
+                "status": "undefined",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Respond to booking request on platform.png"
+    },
+    {
+        "scenario": "Receive Airline booking response and confirmation on booking-check the status updated",
+        "status": "passed",
+        "duration": 176.695,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Check FFR/FFA/FSUBKD message exchange and status update of booking",
+        "status": "passed",
+        "duration": 227.124,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Check generation of FSU BKD upon booking confirmation",
+        "status": "passed",
+        "duration": 108.532,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Assign AWB to the job manually",
+        "status": "failed",
+        "duration": 152.323,
+        "steps": [
+            {
+                "name": "Check the Completed Job Details status",
+                "status": "skipped",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Assign AWB to the job manually.png"
+    },
+    {
+        "scenario": "Assign AWB from stock module (Contractual, Agent uploaded) - ACI, Quick and full job",
+        "status": "failed",
+        "duration": 138.676,
+        "steps": [
+            {
+                "name": "Click on Edit button on Export Job List",
+                "status": "skipped",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Assign AWB from stock module (Contractual, Agent uploaded) - ACI, Quick and full job.png"
+    },
+    {
+        "scenario": "Verify the presence of Export Job Maintenance",
+        "status": "passed",
+        "duration": 157.913,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Verify that user can navigate to Create Quick AWB page",
+        "status": "passed",
+        "duration": 77.179,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Verify that user can Create Export Quick AWB page",
+        "status": "passed",
+        "duration": 120.532,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture Quick AWB - Direct",
+        "status": "passed",
+        "duration": 71.836,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture shipment details using ACI- Direct",
+        "status": "failed",
+        "duration": 93.902,
+        "steps": [
+            {
+                "name": "Enter Cargo Description",
+                "status": "skipped",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Manually capture shipment details using ACI- Direct.png"
+    },
+    {
+        "scenario": "Manually capture shipment details using job - Direct",
+        "status": "passed",
+        "duration": 69.739,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture Quick AWB - Consol",
+        "status": "passed",
+        "duration": 72.412,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture shipment details using ACI- Consol",
+        "status": "passed",
+        "duration": 95.746,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture shipment details using job - Consol",
+        "status": "passed",
+        "duration": 83.538,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "PA able to configure dashboard",
+        "status": "passed",
+        "duration": 43.84,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Check if values are reflecting correctly for configured dashboard",
+        "status": "passed",
+        "duration": 45.701,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Verify OMAN Freight Forwarder Login",
+        "status": "passed",
+        "duration": 79.807,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Invoice generated for platform charges in ACS",
+        "status": "passed",
+        "duration": 89.255,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to view and print Invoice",
+        "status": "passed",
+        "duration": 100.232,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to view shipment details",
+        "status": "passed",
+        "duration": 77.057,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to print AWB copy",
+        "status": "passed",
+        "duration": 80.343,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to manually create and save HAWB",
+        "status": "passed",
+        "duration": 89.665,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to view shipment journey",
+        "status": "passed",
+        "duration": 84.565,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to cancel job (in scenario where FF has created imports job manually)",
+        "status": "passed",
+        "duration": 80.926,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Submit to GHA",
+        "status": "passed",
+        "duration": 112.468,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Create Stock inventory",
+        "status": "passed",
+        "duration": 80.53,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Associate Airline and FF",
+        "status": "passed",
+        "duration": 85.231,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Allocate stock to FF",
+        "status": "passed",
+        "duration": 116.331,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Perform stock operations (withdraw stock, void stock, etc.)",
+        "status": "passed",
+        "duration": 110.702,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "View Stock status",
+        "status": "passed",
+        "duration": 112.914,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Send stock fullfillment reqeuest",
+        "status": "passed",
+        "duration": 126.905,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Respond to stock fullfillment request",
+        "status": "passed",
+        "duration": 140.767,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Send reminder",
+        "status": "passed",
+        "duration": 143.547,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "User able to create platform tariff",
+        "status": "passed",
+        "duration": 84.02,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "User should be able to configure Airline tariff",
+        "status": "passed",
+        "duration": 95.264,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to book slot from shipment job (both auto created and manually created)",
+        "status": "passed",
+        "duration": 76.451,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 Direct shipment (1 Truck)",
+        "status": "passed",
+        "duration": 135.088,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 Direct shipment (Multiple trucks)",
+        "status": "passed",
+        "duration": 97.198,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 consol shipment 2 HAWBS (Single truck)",
+        "status": "passed",
+        "duration": 80.275,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 consol shipment (Multiple trucks)",
+        "status": "passed",
+        "duration": 107.238,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "3 shipments (Single and multiple trucks)",
+        "status": "passed",
+        "duration": 94.268,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Direct part shipment booking",
+        "status": "passed",
+        "duration": 107.778,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Consol part shipment booking",
+        "status": "passed",
+        "duration": 110.289,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Edit VT",
+        "status": "passed",
+        "duration": 63.496,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Cancel VT",
+        "status": "passed",
+        "duration": 80.836,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "VT Print",
+        "status": "passed",
+        "duration": 65.193,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF and Trucker Stakeholder",
+        "status": "passed",
+        "duration": 69.087,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Partial Delivery of Shipment",
+        "status": "passed",
+        "duration": 64.415,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "ACS processes ACI messages and creates shipment records (FWB, FHL, FFM).",
+        "status": "passed",
+        "duration": 64.787,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Data should be updated when revised messages are received",
+        "status": "passed",
+        "duration": 59.517,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Configuration to define event until which data should be updated based on revised message",
+        "status": "passed",
+        "duration": 49.703,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture awb using ACI - Direct",
+        "status": "passed",
+        "duration": 56.749,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture awb using ACI - Consol",
+        "status": "passed",
+        "duration": 57.214,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Manually capture awb using quick ACI - Direct",
+        "status": "failed",
+        "duration": 46.886,
+        "steps": [
+            {
+                "name": "I should see the Import Job List label",
+                "status": "skipped",
+                "duration": 0
+            }
+        ],
+        "tags": [],
+        "screenshot": "screenshots/PCS/Manually capture awb using quick ACI - Direct.png"
+    },
+    {
+        "scenario": "Manually capture awb using quick ACI - Consol",
+        "status": "passed",
+        "duration": 48.126,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "GHA able to view all shipments with or without flights",
+        "status": "passed",
+        "duration": 54.596,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "PA able to configure dashboard",
+        "status": "passed",
+        "duration": 62.551,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Check if values are reflecting correctly for configured dashboard",
+        "status": "passed",
+        "duration": 54.874,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Shipment Journey",
+        "status": "passed",
+        "duration": 44.879,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Truck Slot Management (TSM)",
+        "status": "passed",
+        "duration": 48.916,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Dock-In",
+        "status": "passed",
+        "duration": 63.833,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Proof of delviery",
+        "status": "passed",
+        "duration": 57.13,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Dock-Out",
+        "status": "passed",
+        "duration": 53.627,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Dock Configuration",
+        "status": "passed",
+        "duration": 49.957,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Slot Configuration",
+        "status": "passed",
+        "duration": 62.022,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Yard Check-In",
+        "status": "passed",
+        "duration": 55.302,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "ACS should auto associate shipment based on Standing/Ad-hoc instructions",
+        "status": "passed",
+        "duration": 59.021,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "ACS should auto associate shipment to agent if consignee is same as clearing agent",
+        "status": "passed",
+        "duration": 60.247,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Autocreation of registered agent as consignee in GHA consignee master",
+        "status": "passed",
+        "duration": 66.046,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "IF standing instruction exist and even of consignee is a registered agent",
+        "status": "passed",
+        "duration": 69.743,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "GHA is able to manually associate shipment to agent",
+        "status": "passed",
+        "duration": 58.881,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "GHA is able to unassociate shipment to agent and re-associate",
+        "status": "passed",
+        "duration": 72.218,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "In event of change in consignee details in AWB",
+        "status": "passed",
+        "duration": 62.704,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "In scenario where FF has captured the shipment data in ACS-ACI",
+        "status": "passed",
+        "duration": 58.835,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "ACS should auto create shipment job once the shipment is associated to FF agent",
+        "status": "passed",
+        "duration": 62.903,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to view shipment details",
+        "status": "passed",
+        "duration": 69.247,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to print AWB copy",
+        "status": "passed",
+        "duration": 65.502,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to view HAWB by downloading FHL",
+        "status": "passed",
+        "duration": 72.064,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to manually create and save HAWB",
+        "status": "passed",
+        "duration": 59.349,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to view shipment journey",
+        "status": "passed",
+        "duration": 63.001,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to cancel job",
+        "status": "passed",
+        "duration": 67.779,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "User able to create platform tariff",
+        "status": "passed",
+        "duration": 71.671,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF able to book slot from shipment job",
+        "status": "passed",
+        "duration": 89.957,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 Direct shipment (1 Truck)",
+        "status": "passed",
+        "duration": 68.268,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 Direct shipment (Multiple trucks)",
+        "status": "passed",
+        "duration": 70.754,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 consol shipment 2 HAWBS (Single truck)",
+        "status": "passed",
+        "duration": 55.226,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "1 consol shipment (Multiple trucks)",
+        "status": "passed",
+        "duration": 70.435,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "3 shipments (Single and multiple trucks)",
+        "status": "passed",
+        "duration": 86.334,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Direct part shipment booking",
+        "status": "passed",
+        "duration": 85.651,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Consol part shipment booking",
+        "status": "passed",
+        "duration": 79.957,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "FF and Trucker Stakeholder",
+        "status": "passed",
+        "duration": 59.928,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "Partial Delivery of Shipment",
+        "status": "passed",
+        "duration": 67.257,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    },
+    {
+        "scenario": "iPad Testing",
+        "status": "passed",
+        "duration": 87.631,
+        "steps": [],
+        "tags": [],
+        "screenshot": null
+    }
+]
